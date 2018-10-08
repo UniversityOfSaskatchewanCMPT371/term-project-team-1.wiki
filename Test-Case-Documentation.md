@@ -1,5 +1,246 @@
-The Document for the Test Case Documentation can be found at:
+The Google docs document for this documentation can be found **[HERE](https://docs.google.com/document/d/1Zoqrrtku53mikj_0sMqQDNF7BjlDwGEU8COamv8ZBpM/edit?usp=sharing)**.
 
-https://docs.google.com/document/d/1Zoqrrtku53mikj_0sMqQDNF7BjlDwGEU8COamv8ZBpM/edit?usp=sharing
+# Test Case Documentation
 
-This document is a more in-depth documentation for each test case, giving the ID number, basic user case of how the user would cause this test to need to happen, a short description of a way or ways to perform each test, and then finally the result that the user should expect to happen as a result of each test.
+This test case documentation is meant to be used as a more in depth understanding of each of the test cases in the text matrix; it is a supplementary document, but should give you enough of an idea of each test case, an idea of the test protocol for each test, and what the expected result of the test should be (as well as what the user should expect in the final application). This document is **subject to change** as requirements are expanded and solidified, and tests will be slightly modified or added as the project continues.
+
+##  Test Case ID 1: Scanning of a QR code that is in the database
+### What user does: 
+User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold the scanner to a QR code for a few seconds.
+### How is it tested: 
+Make sure both the scanner’s use of the camera and code work; to do this, automatically allow a phone or emulator to fake a scan in the UI, or alternatively allow the QR scanner to get input in the function.
+### What the user should expect: 
+The user should expect to be sent directly to the card upon scanning it, getting the Professional’s name, image, and all the other information that is on the card.
+
+## Test Case ID 2: Scanning of an item that’s similar but not a QR 
+### What user does: 
+User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold their scanner to something that is similar to a QR code (for example, a bar code)
+### How is it tested: 
+Done in UI by emulate a ‘fake’ barcode scan, or done in code by giving the qr scanning function input that would relate to a barcode being scanned instead.
+### What the user should expect: 
+User would not expect anything to happen; no error would be thrown to the user and the program should continue to run.
+
+## Test Case ID 3: Scan QR Code that is from an item not in the database
+### What user does: 
+User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold the scanner to a QR code for a few seconds.
+### How it is tested: 
+Make sure both the scanner’s use of the camera and code work; to do this, automatically allow a phone or emulator to fake a scan in the UI, or alternatively allow the QR scanner to get input in the function.
+### What the user should expect: 
+The user should expect to be given an error message (toast) saying that the medical personnel is not in the database and to please try a different code.
+
+## Test Case ID 4: Scanning of an item nothing similar to QR
+### What user does: 
+User sent directly to the QR code scanner after opening the app (in future deliverable, this may require an occasional login). The user will then hold their scanner to something random and attempt to scan it
+### How is it tested:
+Done in UI by emulate a ‘fake’ scan of a random item that doesn't relate to any code (ie: a picture), or done in code by giving the qr scanning function input that would relate to random junk information being scanned instead. 
+### What the user should expect: 
+User would not expect anything to happen; no error would be thrown to the user and the program should continue to run.
+
+## Test Case ID 5: Check Camera has Permission
+### What user does: 
+When app starts on first run, user will be asked to allow the cameras to be used, and asked to accept or deny.
+### How is it tested: 
+Tested by setting a variable (cameraUsable) to 0 and changing it to 1, then making sure it is changed to 1, also by keeping it at 0 and seeing what happens.
+### What the user should expect: 
+The user should be allowed to use the app if they accept, and they should be kicked from the app if they deny. If the user clicks again they will be asked to accept/deny again.
+
+## Test Case ID 6: Camera Permissions removed while app is running
+### What user does: 
+While app is running, user either intentionally or unintentionally does actions which remove the camera permissions from the app.
+### How is it tested: 
+Setting a variable (cameraUsable) to 0/False in the middle of the test while it’s running, checking that it is indeed set to 0/False, and seeing what happens when we try another QR read command. This could also be UI tested by removing permissions in the settings while the app is running, and checking the result.
+### What the user should expect: 
+If the user is out of the app and comes back in, they should expect to have to have an accept or decline prompt when they come back in; if they are already in the app, they should get an immediate ask for permissions, with a note/toast that says “Camera permissions removed -- please give permission”
+
+## Test Case ID 7: User tries to use front camera
+### What user does: 
+While in QR reader page, User tries to switch camera while using the QR code to the front camera.
+### How is it tested: 
+Check ALL cameras are set either to their proper variables, where all cameras except the back facing one should be false.
+### What user should expect: 
+User should not be allowed to use the front camera and should be given an message that says “Camera cannot be used”, or something similar.
+
+## Test Case ID 8:Check Card/Item Pulled from DB Correct:
+### What user does: 
+After user scans QR code, user should immediately get sent card with all the information for that specific doctor.
+### How is it tested: 
+Tested in UI by inspection, but also can be tested in code by Scanning a specific QR code in the database, and comparing all that user’s scanned QR code information to the information another static value that is a clone of that exact information, and make sure it’s correct.
+### What user should expect: 
+User should expect that the QR code for that specific doctor matches the information for that specific doctor
+
+## Test Case ID 9: Check Null/Empty QR and what will be given to the user:
+### What user does: 
+User scans a QR that leads to no information/and that QR is checked against DB
+### How it is tested: 
+Functionally link to the database check that there’s no item that’s in the database, and should make sure that no item like that CAN be in the database, as the QR code is the key value for the database.
+### What user should expect: 
+User should expect to be told that the QR code they scanned was invalid in some way, and to stay on the QR code scanning part of the app.
+
+## Test Case ID 10: Test UI Transfers from QR Reader to Card Interface
+###What user does: 
+User scans a correct item and should be sent to the card after scanning without any interaction from their part other then scanning
+### How it is tested: 
+Feed QR reading function a variable with a full set of doctor information, then making sure that it sets the card page to be what we expect it to be, and check that it switches to the screen we expect. With a UI test, this would be done by scanning a QR code and seeing that it leads to the card screen without and extra user input.
+### What user should expect: 
+User should expect the app to change from the QR code scanner to the Card view after a relatively short time.
+
+## Test Case ID 11:  Network drops off during Scan
+### What user does: 
+While user does a QR code scan, phone loses wireless/mobile data connection
+### How it is tested: 
+Functionally tested by creating a test hook that pretends the app is offline, possibly added in the middle of the scan code. UI, we could scan with the wireless on and then turn it off by macro, though this is unwieldy.
+### What user should expect: 
+User should be explicitly told that the app is offline and that no scans made past this point will show a card. Any scans made as the network dropped off will be ignored
+
+## Test Case ID 12: Network drops off after scan but before DB sends card
+### What user does: 
+After user has finished scanning, but before database got card, phone loses wireless/mobile data connection
+### How it is tested: 
+Functionally tested by creating a test hook that pretends the app is offline, specifically after we do the scan; After we do the scan, we use the hook and then run the database connection and card sending code. In a UI test, we could scan with the wireless on and then turn it off by macro, though this is unwieldy.
+### What user should expect: 
+User should be explicitly told that the app is offline and that nothing they can do now will have any effect, but any changes they made as the connection was going offline will be saved/try to be saved when a wireless connection is maintained once again.
+
+## Test Case ID 13: User DB is full and Scan an extra item
+### What user does: 
+The user scans QR code to add to their gallery as per normal, 
+### How it is tested: 
+Functionally tested by creating a ‘pretend’ max for the number of values in a database, and having a ‘full’ database, then scanning for the user and adding to their db. We could also do this by having a piece of data that replicates a scanned card, then putting it in the user’s DB.
+### What user should expect: 
+User should expect card to show up as normal; user should expect oldest card to be deleted.
+
+## Test Case ID 14: DB call to get card times out (takes too long)
+### What user does: 
+The user scans QR code to show card as per normal, 
+### How it is tested: 
+Functionally tested by creating a test hook that allows us to insert a ‘wait time’ that’s really long, and waiting that amount of time before calling the database as per normal.
+### What user should expect: 
+User should not expect the card to show up, and when the database connection times out, the user should be told that the network is congested and to try again later.
+
+## Test Case ID 15: Expected link for doctor information doesn’t exist/Is null
+### What user Does: 
+The user clicks the hyperlink for the doctor’s information on the name on their card
+### How it is tested: 
+UI test would click the link by macro on the name. Test via test hooks and functions by checking the link in the card being null or blank.
+### What user should expect: 
+User should expect an error when they click the link saying “link not found”. Alternatively, the UI should not show the link at all.
+
+## Test Case ID 16: 10 People scan QR at the same time
+### What user Does: 
+User scans a QR code the same/in very close time frame as 9 other users
+### How it is tested: 
+Usability tests with a small group of people. Also run this with a test-hook that fakes a small amount of server congestion.
+### What user should expect: 
+User should expect to get their card to show up, with a decent delay, with a ‘please wait’ message appear after enough time. 
+
+## Test Case ID 17: 500,000 people scan QR at the same time
+### What user Does: 
+The user scans a QR code the same/in very close time frame as 
+499999 other users
+### How it is tested:
+ A test-hook that fakes a massive amount of server congestion.
+### What user should expect: 
+User should expect a timeout with this amount of people attempting to use at once, with a message stating that network is congested and to please try again.
+
+## Test Case ID 18: user tries to create a new card with missing information
+### What user Does: 
+When in the card input form, a user forgets to fill in a field
+### How it is tested: 
+Creating a piece of data with a missing field and attempting to insert it.
+### What user should expect: 
+User should get an error that says field is empty or missing; all data that was already in the field should still be in the field.
+
+## Test Case ID 19: Scan a Doctor QR code when Database empty
+### What user Does: 
+The user scans a QR code in the QR scanner screen as per usual
+### How it is tested: 
+Running the QR scanner function with an empty database, linking to the database and trying to get the information from it.
+### What user should expect: 
+User should expect an error stating that the doctor cannot be found.
+
+## Test Case ID 20: Provider info inserted for card Without QR
+### What user Does: 
+When in the card input form, user fills in the form, but does not get a QR code or key.
+### How it is tested: 
+Having a piece of data without a QR key code and calling the insert function on it after connecting to the database.
+### What user should expect: 
+User should get a fatal error, with a message saying “QR code key not found, cannot be added into database, please try again"
+
+## Test Case ID 21: New item inserted in full database
+### What user Does: 
+When in the card input form, user inserts a new user into the database
+### How it is tested:
+Functionally tested by creating a ‘pretend’ max for the number of values in a database, and having a ‘full’ database, then pretending to insert a user with a static piece of data that we test to ‘insert’ on the full database.
+### What user should expect: 
+User should be told that the doctor database is full and get rid of users before inputting another doctor in the database; the user would still be at the insertion screen.
+
+## Test Case ID 22: Item is attempted to be deleted in empty database
+### What user Does: 
+When in the card input form, the user tries to delete a value By given name or ID.
+### How it is tested: 
+Test connection to an empty database and give it a test piece of information to try to delete, like a random ID string or name string.
+### What user should expect: 
+User should expect to have an error that says the doctor to be deleted could not be found.
+
+## Test Case ID 23: Names in inserted database have spaces, or hyphens
+### What user Does:
+A user tries to insert a that has a space in it in either the first or last name in the card input form
+###  How it is tested: 
+Having a piece of data with a first or last name with a space or hyphen in it, then call the functions to connect and insert into database, and show that the name is way we expect it to be.
+### What user should expect: 
+User should expect their name to take the form of a spaced name for all purposes.
+
+## Test Case ID 24: Admin inserts a doctor with an image in not accepted format
+### What user Does: 
+In the card input form, the admin tries to insert a doctor with an image not accepted for the form.
+### How it is tested: 
+Create piece of data with image that does not fit the right format for the database, then call database connection and insert function, and make sure input is not put into database and that error is given.
+### What user should expect: 
+User should expect this to fail and to get an error saying that the image is not in the expected format(s) and to choose another image.
+
+## Test Case ID 25: Admin inserts a doctor image larger than maximum size
+### What user Does: 
+In the card input form, the admin tries to insert a doctor with an image that goes over the height and width requirements.
+### How it is tested: 
+Create piece of data with a very large image, then call database connection and insert function, input is not put into database and that error is given.
+### What user should expect: 
+User should expect an error that says that the image is too large to use and to chose another image.
+
+## Test Case ID 26: Admin inserts a doctor with an image smaller than the recommended size
+### What user Does: 
+In the card input form, the admin tries to insert an image that is smaller than the recommended size requirements.
+### How it is tested: 
+Create piece of data with a very tiny image, then call database connection and insert function
+### What user should expect: 
+User should expect a warning message to pop up, warning them that the image will be resized to the recommended size, and may end up in the image looking poorly, then asked to confirm or cancel the add. If they confirm, the data will be added to the database with the image resized; otherwise they will be taken back to the card input form.
+
+## Test Case ID 27: Low Memory on phone QR code scanning + Card Showing
+### What user Does: 
+The user scans a card while having a lot of other apps open at the same time
+### How it is tested: 
+Via a test hook/emulator which would replicate low memory phone operation, then running the QR code scanning and card showing algorithms.
+### What user should expect: 
+User should expect it to work, but to work slowly, after an extended period of time, warning should pop up wherever the user is in the app stating that memory is low and to shut down other apps or close the app and try again.
+
+## Test Case ID 28: Item that is not in database is attempted to be deleted
+### What user Does: 
+When in the card input form, the user tries to delete a value by given name or ID.
+### How it is tested: 
+Test a connection to a database that does not contain the item to be deleted and give it a test piece of information to try to delete, like a random ID string or name string.
+### What user should expect: 
+User should expect to have an error that says the doctor to be deleted could not be found.
+
+## Test Case ID 29:Names inputted with invalid characters
+### What user Does: 
+A user tries to insert a that has invalid characters in it in the card input form.
+### How it is tested:  
+Having a piece of data with a first or last name with an invalid character (such as @,#,^,etc), then call the functions to connect and insert into database, and test that the value is not added into the database
+### What user should expect: 
+User should expect an error stating that their name has invalid characters and to try again. All other inputs that were valid should be kept.
+
+## Test Case ID 30:Duplicate item attempted to be added in the database
+### What user Does: 
+The user tries to insert an item in the database that had already been added in the card input form.
+### How it is tested: 
+Simple test by using a database with a set of information, then using one of those pieces of data in the database and trying to add it again. Make sure after this that the item is only in the database once.
+### What user should expect: 
+User should expect an error that says they can not add the same specialist more than once, then be taken back to the card input form page with all the fields cleared of all information.
