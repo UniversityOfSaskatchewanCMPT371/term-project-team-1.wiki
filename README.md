@@ -1,5 +1,7 @@
 # Health Care Card
 
+Currently, patients have to rely on themselves to keep track of whom they see. Due to the large volume of health personnel that they encounter during their hospital stay, there is a need to simplify this process. Our application provides an engaging way for patients to keep track of their health care providers. 
+
 
 
 ## Getting Started
