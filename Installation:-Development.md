@@ -41,7 +41,7 @@ If you want to roll on your own and don't want to use this as a template, you ca
 
 Keep in mind that if you do this, you'll have to **install and link** all dependencies (as well as adding all the necessary native code for each library that requires it).
 
-## Folder sturcture
+## Folder structure
 This template follows a very simple project structure:
 - `src`: This folder is the main container of all the code inside your application.
   - `actions`: This folder contains all actions that can be dispatched to redux.
