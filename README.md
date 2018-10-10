@@ -93,11 +93,11 @@ Add additional notes about how to deploy this on a live system
 ## Built With
 
 
-* [React Native](https://facebook.github.io/react-native/)will be used as the main development framework
+* [React Native](https://facebook.github.io/react-native/)- This will be used as the main development framework
 
-* [Travis CI](https://travis-ci.org/)  -This will be used for continuous integration
+* [Travis CI](https://travis-ci.org/) - This will be used for continuous integration
 
-* [Chai](https://www.chaijs.com/) and [Mocha](https://mochajs.org/)-These two will be used for smoke testing
+* [Chai](https://www.chaijs.com/) and [Mocha](https://mochajs.org/) - These two will be used for smoke testing
 
 
 
