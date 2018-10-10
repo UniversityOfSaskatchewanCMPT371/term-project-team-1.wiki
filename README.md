@@ -92,10 +92,12 @@ Add additional notes about how to deploy this on a live system
 
 ## Built With
 
-* [Dropwizard](http://www.dropwizard.io/1.0.2/docs/) - The web framework used
-*[React Native](https://facebook.github.io/react-native/)will be used as the main development framework
-*[Travis CI](https://travis-ci.org/)  -This will be used for continuous integration
-*[Chai](https://www.chaijs.com/) and [Mocha](https://mochajs.org/)-These two will be used for smoke testing
+
+* [React Native](https://facebook.github.io/react-native/)will be used as the main development framework
+
+* [Travis CI](https://travis-ci.org/)  -This will be used for continuous integration
+
+* [Chai](https://www.chaijs.com/) and [Mocha](https://mochajs.org/)-These two will be used for smoke testing
 
 
 
