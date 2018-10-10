@@ -93,16 +93,17 @@ Add additional notes about how to deploy this on a live system
 ## Built With
 
 * [Dropwizard](http://www.dropwizard.io/1.0.2/docs/) - The web framework used
-* [Maven](https://maven.apache.org/) - Dependency Management
-* [ROME](https://rometools.github.io/rome/) - Used to generate RSS Feeds
+*[React Native](https://facebook.github.io/react-native/)will be used as the main development framework
+*[Travis CI](https://travis-ci.org/)  -This will be used for continuous integration
+*[Chai](https://www.chaijs.com/) and [Mocha](https://mochajs.org/)-These two will be used for smoke testing
+
+
 
 ## Contributing
 
-Please read [CONTRIBUTING.md](https://gist.github.com/PurpleBooth/b24679402957c63ec426) for details on our code of conduct, and the process for submitting pull requests to us.
-
 ## Versioning
+GitHub for version control, issue tracking, and wiki pages
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/your/project/tags). 
 
 
 
