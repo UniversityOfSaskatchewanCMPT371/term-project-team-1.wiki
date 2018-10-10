@@ -1,4 +1,4 @@
-# Health Care Card
+# Health Deck App
 
 Currently, patients have to rely on themselves to keep track of whom they see. Due to the large volume of health personnel that they encounter during their hospital stay, there is a need to simplify this process. Our application provides an engaging way for patients to keep track of their health care providers. 
 
@@ -104,11 +104,6 @@ Please read [CONTRIBUTING.md](https://gist.github.com/PurpleBooth/b24679402957c6
 
 We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/your/project/tags). 
 
-## Authors
-
-* **Billie Thompson** - *Initial work* - [PurpleBooth](https://github.com/PurpleBooth)
-
-See also the list of [contributors](https://github.com/your/project/contributors) who participated in this project.
 
 
 
