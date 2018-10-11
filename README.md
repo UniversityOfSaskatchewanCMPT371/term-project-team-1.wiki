@@ -71,7 +71,7 @@ This template follows a very simple project structure:
 
 
 ### Break down into end to end tests
-
+```
  type 
 
  yarn test after editing  
@@ -88,12 +88,6 @@ The current tests in the system are more proof of concept jest tests then anythi
 after all they're written to test javascript and the code is currently in java so even if you wanted to run them it's not gonna do too much good
 
 ```
-
-
-
-
-
-
 ## Deployment
 
 
