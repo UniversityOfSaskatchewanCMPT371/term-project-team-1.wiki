@@ -72,23 +72,20 @@ This template follows a very simple project structure:
 
 ### Break down into end to end tests
 
-Explain what these tests test and why
-
+ type  yarn test after editing  
+ "dependencies": {},
+ "scripts": {
+   "test": "jest"
+ } this into my package.json from yarn
+The current tests in the system are more proof of concept jest tests then anything else
+after all they're written to test javascript and the code is currently in java so even if you wanted to run them it's not gonna do too much good
 ```
-Give an example
-```
 
-### And coding style tests
 
-Explain what these tests test and why
-
-```
-Give an example
-```
 
 ## Deployment
 
-Add additional notes about how to deploy this on a live system
+
 
 ## Built With
 
