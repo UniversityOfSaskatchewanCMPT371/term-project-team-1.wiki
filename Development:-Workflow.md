@@ -13,6 +13,9 @@ Development for Healthdeck follows the following procedure.
   - When your commits are done, push your branch to the repo to trigger a Travis CI build:
     `git push origin <newbranchname>`
   - IMPORTANT: Check the build result on your branch at https://travis-ci.com/UniversityOfSaskatchewanCMPT371/term-project-team-1 and make sure that the build has not failed!
+- Optional Step: Go to the branch on the GitHub website and compare it to master to make sure that they can be merged. Alternatively, you can do this on the console:  
+`git diff origin/<newbranchname> master
+  - On the `diff` output, a will be the new branch and b will be the master branch 
 - If Travis passes the build, merge the branch to master:  
   `git checkout master`  
   `git merge <newbranchname>`  
