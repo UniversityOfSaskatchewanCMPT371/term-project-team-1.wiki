@@ -1,5 +1,3 @@
-Development
-================================================
 This document explains the project structure of the codebase. 
 
 ## Prerequisites
@@ -25,13 +23,6 @@ This document explains the project structure of the codebase.
   - [Jest](https://facebook.github.io/jest/) and [Enzyme](https://github.com/airbnb/enzyme) for testing.
 
 ## Usage
-
-### Option #1: Using React-Native-Rename
-You can start by cloning this repository and using [react-native-rename](https://github.com/junedomingo/react-native-rename). In the current state of this project, it should give you no issues at all, just run the script, delete your node modules and reinstall them and you should be good to go.
-
-Keep in mind that this library can cause trouble if you are renaming a project that uses `Pods` on the iOS side.
-
-After that you should proceed as with any javascript project:
 - Go to your project's root folder and run `npm install`.
 - Create a `.env` file to store all your configuration constants. Remember to not commit this file, since it can store sensible information of your product.
 - Run `react-native run-ios` or `react-native run-android` to start your application!
@@ -66,5 +57,3 @@ For coding styling we decided to go with ESLint and [Airbnb's styleguide](https:
 This are some posts/guides that explain some things that we use inside the project:
 
 - [React-Native-Navigation and Redux](https://medium.com/react-native-training/explanation-of-react-native-navigation-wix-with-redux-deabcee8edfc).
-
-For further explaining on the decisions made on this template, as well as on how to use it, please refer to the [full tutorial](./docs/Tutorial.pdf)
