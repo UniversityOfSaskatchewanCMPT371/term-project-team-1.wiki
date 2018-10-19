@@ -1,4 +1,3 @@
-# Risk Management Docs
 ### Current Spreadsheet can be found at : 
 https://drive.google.com/file/d/1UZ9x6-kDdV08c0Qt9Ufazu4fT9NHIfmX/view?usp=sharing
 
