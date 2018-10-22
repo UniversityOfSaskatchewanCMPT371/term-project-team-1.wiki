@@ -1,0 +1,1 @@
+This is a link to what we discussed with our stakeholder and questions we asked in our second meeting https://docs.google.com/document/d/1DlRb8PvuV3KjS-pBB8vauA51zJnj3q1f9nQ6KYZDFk8/edit?usp=sharing.
