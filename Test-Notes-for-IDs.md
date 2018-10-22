@@ -1,5 +1,5 @@
 ### Some Notes on tests from the Test Leader (Jesse)
--- For your sanity and mine --
+_-- For your sanity and mine --_
 
 # Test notes for ID1:
 **Tests were simple jest tests that tested basic functionality. They were more example stubs then anything else. They did not explicitly test the code as the code was in java and Jest tests are javascript based. They also weren't written with React Native in mind.**
