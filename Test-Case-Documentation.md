@@ -4,7 +4,8 @@ The Google docs document for this documentation can be found **[HERE](https://do
 
 This test case documentation is meant to be used as a more in depth understanding of each of the test cases in the text matrix; it is a supplementary document, but should give you enough of an idea of each test case, an idea of the test protocol for each test, and what the expected result of the test should be (as well as what the user should expect in the final application). This document is **subject to change** as requirements are expanded and solidified, and tests will be slightly modified or added as the project continues.
 
-##  Test Case ID 1: Scanning of a QR code that is in the database
+##  Test Case ID 1: Scanning of a QR code that is in the database using Android
+### Platform: Android
 ### What user does: 
 User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold the scanner to a QR code for a few seconds.
 ### How is it tested: 
@@ -12,7 +13,17 @@ Make sure both the scanner’s use of the camera and code work; to do this, auto
 ### What the user should expect: 
 The user should expect to be sent directly to the card upon scanning it, getting the Professional’s name, image, and all the other information that is on the card.
 
-## Test Case ID 2: Scanning of an item that’s similar but not a QR 
+##  Test Case ID 2: Scanning of a QR code that is in the database using iOS
+### Platform: iOS
+### What user does: 
+User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold the scanner to a QR code for a few seconds.
+### How is it tested: 
+Make sure both the scanner’s use of the camera and code work; to do this, automatically allow a phone or emulator to fake a scan in the UI, or alternatively allow the QR scanner to get input in the function.
+### What the user should expect: 
+The user should expect to be sent directly to the card upon scanning it, getting the Professional’s name, image, and all the other information that is on the card.
+
+## Test Case ID 3: Scanning of an item that’s similar but not a QR using Android
+### Platform: Android
 ### What user does: 
 User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold their scanner to something that is similar to a QR code (for example, a bar code)
 ### How is it tested: 
@@ -20,7 +31,17 @@ Done in UI by emulate a ‘fake’ barcode scan, or done in code by giving the q
 ### What the user should expect: 
 User would not expect anything to happen; no error would be thrown to the user and the program should continue to run.
 
-## Test Case ID 3: Scan QR Code that is from an item not in the database
+## Test Case ID 4: Scanning of an item that’s similar but not a QR using iOS
+### Platform: iOS
+### What user does: 
+User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold their scanner to something that is similar to a QR code (for example, a bar code)
+### How is it tested: 
+Done in UI by emulate a ‘fake’ barcode scan, or done in code by giving the qr scanning function input that would relate to a barcode being scanned instead.
+### What the user should expect: 
+User would not expect anything to happen; no error would be thrown to the user and the program should continue to run.
+
+## Test Case ID 5: Scan QR Code that is from an item not in the database using Android
+### Platform: Android
 ### What user does: 
 User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold the scanner to a QR code for a few seconds.
 ### How it is tested: 
@@ -28,7 +49,17 @@ Make sure both the scanner’s use of the camera and code work; to do this, auto
 ### What the user should expect: 
 The user should expect to be given an error message (toast) saying that the medical personnel is not in the database and to please try a different code.
 
-## Test Case ID 4: Scanning of an item nothing similar to QR
+## Test Case ID 6: Scan QR Code that is from an item not in the database using iOS
+### Platform: iOS
+### What user does: 
+User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold the scanner to a QR code for a few seconds.
+### How it is tested: 
+Make sure both the scanner’s use of the camera and code work; to do this, automatically allow a phone or emulator to fake a scan in the UI, or alternatively allow the QR scanner to get input in the function.
+### What the user should expect: 
+The user should expect to be given an error message (toast) saying that the medical personnel is not in the database and to please try a different code.
+
+## Test Case ID 7: Scanning of an item nothing similar to QR using Android
+### Platform: Android
 ### What user does: 
 User sent directly to the QR code scanner after opening the app (in future deliverable, this may require an occasional login). The user will then hold their scanner to something random and attempt to scan it
 ### How is it tested:
@@ -36,7 +67,17 @@ Done in UI by emulate a ‘fake’ scan of a random item that doesn't relate to 
 ### What the user should expect: 
 User would not expect anything to happen; no error would be thrown to the user and the program should continue to run.
 
-## Test Case ID 5: Check Camera has Permission
+## Test Case ID 8: Scanning of an item nothing similar to QR using iOS
+### Platform: iOS
+### What user does: 
+User sent directly to the QR code scanner after opening the app (in future deliverable, this may require an occasional login). The user will then hold their scanner to something random and attempt to scan it
+### How is it tested:
+Done in UI by emulate a ‘fake’ scan of a random item that doesn't relate to any code (ie: a picture), or done in code by giving the qr scanning function input that would relate to random junk information being scanned instead. 
+### What the user should expect: 
+User would not expect anything to happen; no error would be thrown to the user and the program should continue to run.
+
+## Test Case ID 9: Check Camera has Permission using Android
+### Platform: Android
 ### What user does: 
 When app starts on first run, user will be asked to allow the cameras to be used, and asked to accept or deny.
 ### How is it tested: 
@@ -44,7 +85,17 @@ Tested by setting a variable (cameraUsable) to 0 and changing it to 1, then maki
 ### What the user should expect: 
 The user should be allowed to use the app if they accept, and they should be kicked from the app if they deny. If the user clicks again they will be asked to accept/deny again.
 
-## Test Case ID 6: Camera Permissions removed while app is running
+## Test Case ID 10: Check Camera has Permission using iOS
+### Platform: iOS
+### What user does: 
+When app starts on first run, user will be asked to allow the cameras to be used, and asked to accept or deny.
+### How is it tested: 
+Tested by setting a variable (cameraUsable) to 0 and changing it to 1, then making sure it is changed to 1, also by keeping it at 0 and seeing what happens.
+### What the user should expect: 
+The user should be allowed to use the app if they accept, and they should be kicked from the app if they deny. If the user clicks again they will be asked to accept/deny again.
+
+## Test Case ID 11: Camera Permissions removed while app is running using Android
+### Platform: Android
 ### What user does: 
 While app is running, user either intentionally or unintentionally does actions which remove the camera permissions from the app.
 ### How is it tested: 
@@ -52,7 +103,17 @@ Setting a variable (cameraUsable) to 0/False in the middle of the test while it�
 ### What the user should expect: 
 If the user is out of the app and comes back in, they should expect to have to have an accept or decline prompt when they come back in; if they are already in the app, they should get an immediate ask for permissions, with a note/toast that says “Camera permissions removed -- please give permission”
 
-## Test Case ID 7: User tries to use front camera
+## Test Case ID 12: Camera Permissions removed while app is running using iOS
+### Platform: iOS
+### What user does: 
+While app is running, user either intentionally or unintentionally does actions which remove the camera permissions from the app.
+### How is it tested: 
+Setting a variable (cameraUsable) to 0/False in the middle of the test while it’s running, checking that it is indeed set to 0/False, and seeing what happens when we try another QR read command. This could also be UI tested by removing permissions in the settings while the app is running, and checking the result.
+### What the user should expect: 
+If the user is out of the app and comes back in, they should expect to have to have an accept or decline prompt when they come back in; if they are already in the app, they should get an immediate ask for permissions, with a note/toast that says “Camera permissions removed -- please give permission”
+
+## Test Case ID 13: User tries to use front camera using Android
+### Platform: Android
 ### What user does: 
 While in QR reader page, User tries to switch camera while using the QR code to the front camera.
 ### How is it tested: 
@@ -60,7 +121,17 @@ Check ALL cameras are set either to their proper variables, where all cameras ex
 ### What user should expect: 
 User should not be allowed to use the front camera and should be given an message that says “Camera cannot be used”, or something similar.
 
-## Test Case ID 8:Check Card/Item Pulled from DB Correct:
+## Test Case ID 14: User tries to use front camera using iOS
+### Platform: iOS
+### What user does: 
+While in QR reader page, User tries to switch camera while using the QR code to the front camera.
+### How is it tested: 
+Check ALL cameras are set either to their proper variables, where all cameras except the back facing one should be false.
+### What user should expect: 
+User should not be allowed to use the front camera and should be given an message that says “Camera cannot be used”, or something similar.
+
+## Test Case ID 15: Check Card/Item Pulled from DB Correct using Android
+### Platform: Android
 ### What user does: 
 After user scans QR code, user should immediately get sent card with all the information for that specific doctor.
 ### How is it tested: 
@@ -68,7 +139,17 @@ Tested in UI by inspection, but also can be tested in code by Scanning a specifi
 ### What user should expect: 
 User should expect that the QR code for that specific doctor matches the information for that specific doctor
 
-## Test Case ID 9: Check Null/Empty QR and what will be given to the user:
+## Test Case ID 16: Check Card/Item Pulled from DB Correct using iOS
+### Platform: iOS
+### What user does: 
+After user scans QR code, user should immediately get sent card with all the information for that specific doctor.
+### How is it tested: 
+Tested in UI by inspection, but also can be tested in code by Scanning a specific QR code in the database, and comparing all that user’s scanned QR code information to the information another static value that is a clone of that exact information, and make sure it’s correct.
+### What user should expect: 
+User should expect that the QR code for that specific doctor matches the information for that specific doctor
+
+## Test Case ID 17: Check Null/Empty QR and what will be given to the user using Android
+### Platform: Android
 ### What user does: 
 User scans a QR that leads to no information/and that QR is checked against DB
 ### How it is tested: 
@@ -76,15 +157,35 @@ Functionally link to the database check that there’s no item that’s in the d
 ### What user should expect: 
 User should expect to be told that the QR code they scanned was invalid in some way, and to stay on the QR code scanning part of the app.
 
-## Test Case ID 10: Test UI Transfers from QR Reader to Card Interface
-###What user does: 
+## Test Case ID 18: Check Null/Empty QR and what will be given to the user using iOS
+### Platform: iOS
+### What user does: 
+User scans a QR that leads to no information/and that QR is checked against DB
+### How it is tested: 
+Functionally link to the database check that there’s no item that’s in the database, and should make sure that no item like that CAN be in the database, as the QR code is the key value for the database.
+### What user should expect: 
+User should expect to be told that the QR code they scanned was invalid in some way, and to stay on the QR code scanning part of the app.
+
+## Test Case ID 19: Test UI Transfers from QR Reader to Card Interface using Android
+### Platform: Android
+### What user does: 
 User scans a correct item and should be sent to the card after scanning without any interaction from their part other then scanning
 ### How it is tested: 
 Feed QR reading function a variable with a full set of doctor information, then making sure that it sets the card page to be what we expect it to be, and check that it switches to the screen we expect. With a UI test, this would be done by scanning a QR code and seeing that it leads to the card screen without and extra user input.
 ### What user should expect: 
 User should expect the app to change from the QR code scanner to the Card view after a relatively short time.
 
-## Test Case ID 11:  Network drops off during Scan
+## Test Case ID 20: Test UI Transfers from QR Reader to Card Interface using iOS
+### Platform: iOS
+### What user does: 
+User scans a correct item and should be sent to the card after scanning without any interaction from their part other then scanning
+### How it is tested: 
+Feed QR reading function a variable with a full set of doctor information, then making sure that it sets the card page to be what we expect it to be, and check that it switches to the screen we expect. With a UI test, this would be done by scanning a QR code and seeing that it leads to the card screen without and extra user input.
+### What user should expect: 
+User should expect the app to change from the QR code scanner to the Card view after a relatively short time.
+
+## Test Case ID 21:  Network drops off during Scan using Android
+### Platform: Android
 ### What user does: 
 While user does a QR code scan, phone loses wireless/mobile data connection
 ### How it is tested: 
@@ -92,7 +193,17 @@ Functionally tested by creating a test hook that pretends the app is offline, po
 ### What user should expect: 
 User should be explicitly told that the app is offline and that no scans made past this point will show a card. Any scans made as the network dropped off will be ignored
 
-## Test Case ID 12: Network drops off after scan but before DB sends card
+## Test Case ID 22:  Network drops off during Scan using iOS
+### Platform: iOS
+### What user does: 
+While user does a QR code scan, phone loses wireless/mobile data connection
+### How it is tested: 
+Functionally tested by creating a test hook that pretends the app is offline, possibly added in the middle of the scan code. UI, we could scan with the wireless on and then turn it off by macro, though this is unwieldy.
+### What user should expect: 
+User should be explicitly told that the app is offline and that no scans made past this point will show a card. Any scans made as the network dropped off will be ignored
+
+## Test Case ID 23: Network drops off after scan but before DB sends card using Android
+### Platform: Android
 ### What user does: 
 After user has finished scanning, but before database got card, phone loses wireless/mobile data connection
 ### How it is tested: 
@@ -100,7 +211,17 @@ Functionally tested by creating a test hook that pretends the app is offline, sp
 ### What user should expect: 
 User should be explicitly told that the app is offline and that nothing they can do now will have any effect, but any changes they made as the connection was going offline will be saved/try to be saved when a wireless connection is maintained once again.
 
-## Test Case ID 13: User DB is full and Scan an extra item
+## Test Case ID 24: Network drops off after scan but before DB sends card using iOS
+### Platform: iOS
+### What user does: 
+After user has finished scanning, but before database got card, phone loses wireless/mobile data connection
+### How it is tested: 
+Functionally tested by creating a test hook that pretends the app is offline, specifically after we do the scan; After we do the scan, we use the hook and then run the database connection and card sending code. In a UI test, we could scan with the wireless on and then turn it off by macro, though this is unwieldy.
+### What user should expect: 
+User should be explicitly told that the app is offline and that nothing they can do now will have any effect, but any changes they made as the connection was going offline will be saved/try to be saved when a wireless connection is maintained once again.
+
+## Test Case ID 25: User DB is full and Scan an extra item using Android
+### Platform: Android
 ### What user does: 
 The user scans QR code to add to their gallery as per normal, 
 ### How it is tested: 
@@ -108,7 +229,26 @@ Functionally tested by creating a ‘pretend’ max for the number of values in 
 ### What user should expect: 
 User should expect card to show up as normal; user should expect oldest card to be deleted.
 
-## Test Case ID 14: DB call to get card times out (takes too long)
+## Test Case ID 26: User DB is full and Scan an extra item using iOS
+### Platform: iOS
+### What user does: 
+The user scans QR code to add to their gallery as per normal, 
+### How it is tested: 
+Functionally tested by creating a ‘pretend’ max for the number of values in a database, and having a ‘full’ database, then scanning for the user and adding to their db. We could also do this by having a piece of data that replicates a scanned card, then putting it in the user’s DB.
+### What user should expect: 
+User should expect card to show up as normal; user should expect oldest card to be deleted.
+
+## Test Case ID 27: DB call to get card times out (takes too long) using Android
+### Platform: Android
+### What user does: 
+The user scans QR code to show card as per normal, 
+### How it is tested: 
+Functionally tested by creating a test hook that allows us to insert a ‘wait time’ that’s really long, and waiting that amount of time before calling the database as per normal.
+### What user should expect: 
+User should not expect the card to show up, and when the database connection times out, the user should be told that the network is congested and to try again later.
+
+## Test Case ID 28: DB call to get card times out (takes too long) using iOS
+### Platform: iOS
 ### What user does: 
 The user scans QR code to show card as per normal, 
 ### How it is tested: 
