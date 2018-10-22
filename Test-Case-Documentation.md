@@ -4,8 +4,7 @@ The Google docs document for this documentation can be found **[HERE](https://do
 
 This test case documentation is meant to be used as a more in depth understanding of each of the test cases in the text matrix; it is a supplementary document, but should give you enough of an idea of each test case, an idea of the test protocol for each test, and what the expected result of the test should be (as well as what the user should expect in the final application). This document is **subject to change** as requirements are expanded and solidified, and tests will be slightly modified or added as the project continues.
 
-##  Test Case ID 1: Scanning of a QR code that is in the database using Android
-### Platform: Android
+##  Test Case ID 1: Scanning of a QR code that is in the database
 ### What user does: 
 User will be sent directly to the QR code scanner after opening the app (in future deliverables, this may require an occasional login). The user will then hold the scanner to a QR code for a few seconds.
 ### How is it tested: 
@@ -245,3 +244,5 @@ The user tries to insert an item in the database that had already been added in 
 Simple test by using a database with a set of information, then using one of those pieces of data in the database and trying to add it again. Make sure after this that the item is only in the database once.
 ### What user should expect: 
 User should expect an error that says they can not add the same specialist more than once, then be taken back to the card input form page with all the fields cleared of all information.
+
+test
