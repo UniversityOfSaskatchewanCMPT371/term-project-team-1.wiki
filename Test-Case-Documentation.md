@@ -546,3 +546,257 @@ User clicks on “Complete Stay” button on “current stay” page. They then 
 
 ### What user should expect: 
 The current stay should be saved in their Event Decks page. And a new stay will be started in the current stay page.
+
+## Test Case ID 61: User Deletes Deck on Android
+### Platform: Android
+### What user Does: 
+While looking at all their decks, the user tries to delete a deck, then confirms that they wish to delete the deck
+### How it is tested: 
+
+### What user should expect: 
+User's deck should be deleted from the group of decks; the deletion will be unable to be undone.
+
+## Test Case ID 62: User Deletes Deck on iOS
+### Platform: iOS
+### What user Does: 
+While looking at all their decks, the user tries to delete a deck, then confirms that they wish to delete the deck
+### How it is tested: 
+
+### What user should expect: 
+User's deck should be deleted from the group of decks; the deletion will be unable to be undone.
+
+## Test Case ID 63: User tells Binder to be sorted A-Z on Android
+### Platform: Android
+### What user Does: 
+While looking at the cards in their binder, the user clicks on the filters at the bottom of the page, and selects the ability to filter/sort alphabetically.
+### How it is tested: 
+
+### What user should expect: 
+User's cards in their albums should be filtered from A-Z.
+
+## Test Case ID 64: User tells Binder to be sorted A-Z on iOS
+### Platform: iOS
+### What user Does: 
+While looking at the cards in their binder, the user clicks on the filters at the bottom of the page, and selects the ability to filter/sort alphabetically.
+### How it is tested: 
+
+### What user should expect: 
+User's cards in their albums should be filtered from A-Z.
+
+## Test Case ID 65: User tells Binder to be sorted by Profession on Android
+## Platform: Android
+### What user Does: 
+While looking at the cards in their binder, the user clicks on the filters at the bottom of the page, and selects the ability to filter/sort by a specific profession.
+### How it is tested: 
+
+### What user should expect: 
+User's cards in their albums should be filtered to show all cards from one profession only.
+
+## Test Case ID 66: User tells Binder to be sorted by date acquired on iOS
+## Platform: iOS
+### What user Does: 
+While looking at the cards in their binder, the user clicks on the filters at the bottom of the page, and selects the ability to filter/sort by earliest from latest date acquired.
+### How it is tested: 
+
+### What user should expect: 
+User's cards in their albums should be filtered to show all cards from date closest to the current date to the date furthest from the current date scanned; from earliest to latest.
+
+## Test Case ID 67: User intentionally closes app on Android
+## Platform: Android
+### What user Does: 
+At any time, when the user uses the app, the user moves away from the app and closes it.
+### How it is tested: 
+
+### What user should expect: 
+User should expect the app to take them back to the QR Reader screen when they reopen the app; if the user hasn't logged in for a while, they will be taken to the Login Screen instead.
+
+## Test Case ID 68: User intentionally closes app on iOS
+## Platform: iOS
+### What user Does: 
+At any time, when the user uses the app, the user moves away from the app and closes it.
+### How it is tested: 
+
+### What user should expect: 
+User should expect the app to take them back to the QR Reader screen when they reopen the app; if the user hasn't logged in for a while, they will be taken to the Login Screen instead.
+
+## Test Case ID 69: Phone battery dies on Android
+## Platform: Android
+### What user Does: 
+At any time, when the user uses the app, the battery dies and the phone shuts off, turning off the app.
+### How it is tested: 
+
+### What user should expect: 
+User should expect the app to take them back to the QR Reader screen when they reopen the app; if the user hasn't logged in for a while, they will be taken to the Login Screen instead.
+
+## Test Case ID 70: Phone battery dies on iOS
+## Platform: iOS
+### What user Does: 
+At any time, when the user uses the app, the battery dies and the phone shuts off, turning off the app.
+### How it is tested: 
+
+### What user should expect: 
+User should expect the app to take them back to the QR Reader screen when they reopen the app; if the user hasn't logged in for a while, they will be taken to the Login Screen instead.
+
+## Test Case ID 71: User tries to look through deck while offline
+# Platform: N/A
+### What user Does: 
+While the user is offline, the user tries to look through a deck of all cards for a stay
+### How it is tested: 
+
+### What user should expect: 
+User should expect to see all the cards added before they were offline from their app. If the deck is for the current stay, any cards added just before they went offline or while they were offline will not be shown
+
+## Test Case ID 72: User tries to look through album while offline
+# Platform: N/A
+### What user Does: 
+While the user is offline, the user tries to look through a album of all their scanned cards.
+### How it is tested: 
+
+### What user should expect: 
+User should expect to see all the cards added before they were offline from their app; any cards added just before they went offline or while they were offline will not be shown until they are able to get back online, however.
+
+## Test Case ID 73: User tries to look at specific card in Event Deck while offline
+### What user Does: 
+While the user is offline, the user tries to look at a specific card in one of their event decks.
+### How it is tested: 
+
+### What user should expect: 
+User should expect to be able to look at the card while offline; if they are a doctor, their link will be accessible but will not work while offline. 
+
+## Test Case ID 74: User tries to look at specific card in binder while offline
+### What user Does: 
+While the user is offline, the user tries to look at a specific card in their binder.
+### How it is tested: 
+
+### What user should expect: 
+User should expect to be able to look at the card while offline; if they are a doctor, their link will be accessible but will not work while offline. 
+
+## Test Case ID 75: User tries to scan QR code to create new deck before ending an old stay after long time unopen
+### What user Does: 
+After a long time with the user not using the app, the user tries to scan a QR code before ending a stay
+### How it is tested: 
+
+### What user should expect: 
+The user should be prompted to let them know that they haven't used the app in a while and that they still have a stay that is unfinished, and asked whether or not they are still on that stay or if this is a new visit. If they say it's a new visit, the current stay stops and a new stay stops, adding the new card scanned in the new deck. Otherwise, we add the new card to the previous deck.
+
+## Test Case ID 76: User Opens app after long time not open (a month +) with unclosed deck
+### What user Does: 
+After a long time with the user not using the app, the user opens the app with an unclosed deck.
+### How it is tested: 
+
+### What user should expect: 
+The user should be prompted to let them know that they haven't used the app in a while and that they still have a stay that is unfinished, and asked whether or not they are still on that stay or if this is a new visit. If they say it's a new visit, the current stay stops and a new stay stops. Otherwise, we keep the old deck open.
+
+## Test Case ID 77: User attempts to delete a deck without any decks created
+### What user Does: 
+The user opens their decks page, which is empty, and tries to delete a deck.
+### How it is tested: 
+
+### What user should expect: 
+The user should be told that there are no decks to delete, and so this is an invalid operation.
+
+## Test Case ID 78: User attempts to delete a deck without any decks created
+### What user Does: 
+The user opens their decks page, which is empty, and tries to delete a deck.
+### How it is tested: 
+
+### What user should expect: 
+The user should be told that there are no decks to delete, and so this is an invalid operation.
+
+## Test Case ID 79: User Tries to name Deck with just spaces
+### What user Does: 
+The user, while looking at all their decks,clicks on the deck's name and tries to rename it to just spaces.
+### How it is tested: 
+
+### What user should expect: 
+The user should be told that this is an invalid name, and change the name to what it was previously.
+
+## Test Case ID 80: User Tries to name Deck with invalid character
+### What user Does: 
+The user, while looking at all their decks,clicks on the deck's name and attempts to rename it using some set of invalid characters. (%,$,^,*)
+### How it is tested: 
+
+### What user should expect: 
+The user should be told that this is an invalid name, and change the name to what it was previously.
+
+## Test Case ID 81: User Tries to name Deck with another language
+### What user Does: 
+The user, while looking at all their decks,clicks on the deck's name and attempts to rename it using symbols commonly used in other languages.
+### How it is tested: 
+
+### What user should expect: 
+The user should be expect that their name of their deck will be successfully changed.
+
+## Test Case ID 82: User Tries to name Deck with another language
+### What user Does: 
+The user, while looking at all their decks,clicks on the deck's name and attempts to rename it using symbols commonly used in other languages.
+### How it is tested: 
+
+### What user should expect: 
+The user should be expect that their name of their deck will be successfully changed.
+
+## Test Case ID 83: User Opens list of decks with no decks created
+### What user Does: 
+The user attempts to look at their decks but have none created as no cards have been scanned
+### How it is tested: 
+
+### What user should expect: 
+The user should expect to see an empty list of decks.
+
+## Test Case ID 84: User Opens card binder with no cards scanned
+### What user Does: 
+The user attempts to look at their card binder but there are no cards scanned.
+### How it is tested: 
+
+### What user should expect: 
+The user should expect to see an empty binder.
+
+
+## Test Case ID 85: 10 Users go to a deck they've created concurrently
+### What user Does: 
+10 users attempt to look at their own decks at the same time.
+### How it is tested: 
+
+### What user should expect: 
+Each user should expect no slowdown as the app should get all the user's individual cards after the first scan or upon opening the app, so going to their decks should change nothing.
+
+
+## Test Case ID 86: 500,000 Users go to a deck they've created concurrently
+### What user Does: 
+500,000 users attempt to look at their own decks at the same time.
+### How it is tested: 
+
+### What user should expect: 
+Each user should expect no slowdown as the app should get all the user's individual cards after the first scan or upon opening the app, so going to their decks should change nothing.
+
+## Test Case ID 87: 10 Users go to their binders concurrently
+### What user Does: 
+10 users attempt to look at their own binders at the same time.
+### How it is tested: 
+
+### What user should expect: 
+Each user should expect no slowdown as the app should get all the user's individual cards after the first scan or upon opening the app, so going to their binders should change nothing.
+
+## Test Case ID 88: 500,000 Users go to their binders concurrently
+### What user Does: 
+500,000 users attempt to look at their own binders at the same time.
+### How it is tested: 
+
+### What user should expect: 
+Each user should expect no slowdown as the app should get all the user's individual cards after the first scan or upon opening the app, so going to their binders should change nothing.
+
+## Test Case ID 89: User Tries to Delete a Deck While offline
+### What user Does: 
+While the user is offline, the user goes to their decks and tries to delete a deck.
+### How it is tested: 
+
+### What user should expect: 
+The user should expect the deck to be deleted, but the change should not be reflected in the database until the user is back online.
+
+## Test Case ID 90: User Attempts to see a Specific Card from their album
+### What user Does: 
+While the user is in their album/binder, the user clicks on a specific card in their album.
+### How it is tested: 
+
+### What user should expect: 
+The user should be able to look at that specific card.
