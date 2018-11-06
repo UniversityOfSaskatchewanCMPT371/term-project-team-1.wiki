@@ -2,6 +2,7 @@
 
 Spreadsheet for Test Matrix of most recent deliverable can be found **[HERE](https://docs.google.com/spreadsheets/d/1CHLAByvyYT-ioMC4QfAG4G2h7mEv_VyYgQfoe7L5UbY/edit?usp=sharing)**
 
+### Description
 Test matrix for test coverage of the HealthDeck App. At the moment, despite not being implemented, every major function of the system (QR Code Reader, Database, Card, Admin Privileges, Event Deck, Binder and even starting and ending the app) are considered. Orthogonal testing is shown partially to test the inputs for the doctor; As development continues Orthogonal Testing will be a separate sheet in the overall spreadsheet file. Additionally, I have added a quick check that at a glance shows whether or not something has been tested or not. As this continues more tests should be actually implemented in the test suite and  more tests will be added and more concrete in nature.
 
 # Archived Versions
