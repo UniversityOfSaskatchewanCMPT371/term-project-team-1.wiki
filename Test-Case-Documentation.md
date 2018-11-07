@@ -1,6 +1,3 @@
-The Google docs document for this documentation can be found **[HERE](https://docs.google.com/document/d/1Zoqrrtku53mikj_0sMqQDNF7BjlDwGEU8COamv8ZBpM/edit?usp=sharing)**.
-Note it is out of date but will be updated to be equal to the Wiki after ID2.
-
 # Test Case Documentation
 
 This test case documentation is meant to be used as a more in depth understanding of each of the test cases in the text matrix; it is a supplementary document, but should give you enough of an idea of each test case, an idea of the test protocol for each test, and what the expected result of the test should be (as well as what the user should expect in the final application). This document is **subject to change** as requirements are expanded and solidified, and tests will be slightly modified or added as the project continues.
@@ -638,7 +635,7 @@ At any time, when the user uses the app, the battery dies and the phone shuts of
 User should expect the app to take them back to the QR Reader screen when they reopen the app; if the user hasn't logged in for a while, they will be taken to the Login Screen instead.
 
 ## Test Case ID 71: User tries to look through deck while offline
-# Platform: N/A
+## Platform: N/A
 ### What user Does: 
 While the user is offline, the user tries to look through a deck of all cards for a stay
 ### How it is tested: 
@@ -647,7 +644,7 @@ While the user is offline, the user tries to look through a deck of all cards fo
 User should expect to see all the cards added before they were offline from their app. If the deck is for the current stay, any cards added just before they went offline or while they were offline will not be shown
 
 ## Test Case ID 72: User tries to look through album while offline
-# Platform: N/A
+## Platform: N/A
 ### What user Does: 
 While the user is offline, the user tries to look through a album of all their scanned cards.
 ### How it is tested: 
@@ -656,6 +653,7 @@ While the user is offline, the user tries to look through a album of all their s
 User should expect to see all the cards added before they were offline from their app; any cards added just before they went offline or while they were offline will not be shown until they are able to get back online, however.
 
 ## Test Case ID 73: User tries to look at specific card in Event Deck while offline
+## Platform: N/A
 ### What user Does: 
 While the user is offline, the user tries to look at a specific card in one of their event decks.
 ### How it is tested: 
@@ -664,6 +662,7 @@ While the user is offline, the user tries to look at a specific card in one of t
 User should expect to be able to look at the card while offline; if they are a doctor, their link will be accessible but will not work while offline. 
 
 ## Test Case ID 74: User tries to look at specific card in binder while offline
+## Platform: N/A
 ### What user Does: 
 While the user is offline, the user tries to look at a specific card in their binder.
 ### How it is tested: 
@@ -672,6 +671,7 @@ While the user is offline, the user tries to look at a specific card in their bi
 User should expect to be able to look at the card while offline; if they are a doctor, their link will be accessible but will not work while offline. 
 
 ## Test Case ID 75: User tries to scan QR code to create new deck before ending an old stay after long time unopen
+## Platform: N/A
 ### What user Does: 
 After a long time with the user not using the app, the user tries to scan a QR code before ending a stay
 ### How it is tested: 
@@ -680,6 +680,7 @@ After a long time with the user not using the app, the user tries to scan a QR c
 The user should be prompted to let them know that they haven't used the app in a while and that they still have a stay that is unfinished, and asked whether or not they are still on that stay or if this is a new visit. If they say it's a new visit, the current stay stops and a new stay stops, adding the new card scanned in the new deck. Otherwise, we add the new card to the previous deck.
 
 ## Test Case ID 76: User Opens app after long time not open (a month +) with unclosed deck
+## Platform: N/A
 ### What user Does: 
 After a long time with the user not using the app, the user opens the app with an unclosed deck.
 ### How it is tested: 
@@ -688,6 +689,7 @@ After a long time with the user not using the app, the user opens the app with a
 The user should be prompted to let them know that they haven't used the app in a while and that they still have a stay that is unfinished, and asked whether or not they are still on that stay or if this is a new visit. If they say it's a new visit, the current stay stops and a new stay stops. Otherwise, we keep the old deck open.
 
 ## Test Case ID 77: User attempts to delete a deck without any decks created
+## Platform: N/A
 ### What user Does: 
 The user opens their decks page, which is empty, and tries to delete a deck.
 ### How it is tested: 
@@ -696,6 +698,7 @@ The user opens their decks page, which is empty, and tries to delete a deck.
 The user should be told that there are no decks to delete, and so this is an invalid operation.
 
 ## Test Case ID 78: User attempts to delete a deck without any decks created
+## Platform: N/A
 ### What user Does: 
 The user opens their decks page, which is empty, and tries to delete a deck.
 ### How it is tested: 
@@ -704,6 +707,7 @@ The user opens their decks page, which is empty, and tries to delete a deck.
 The user should be told that there are no decks to delete, and so this is an invalid operation.
 
 ## Test Case ID 79: User Tries to name Deck with just spaces
+## Platform: N/A
 ### What user Does: 
 The user, while looking at all their decks,clicks on the deck's name and tries to rename it to just spaces.
 ### How it is tested: 
@@ -712,6 +716,7 @@ The user, while looking at all their decks,clicks on the deck's name and tries t
 The user should be told that this is an invalid name, and change the name to what it was previously.
 
 ## Test Case ID 80: User Tries to name Deck with invalid character
+## Platform: N/A
 ### What user Does: 
 The user, while looking at all their decks,clicks on the deck's name and attempts to rename it using some set of invalid characters. (%,$,^,*)
 ### How it is tested: 
@@ -720,6 +725,7 @@ The user, while looking at all their decks,clicks on the deck's name and attempt
 The user should be told that this is an invalid name, and change the name to what it was previously.
 
 ## Test Case ID 81: User Tries to name Deck with another language
+## Platform: N/A
 ### What user Does: 
 The user, while looking at all their decks,clicks on the deck's name and attempts to rename it using symbols commonly used in other languages.
 ### How it is tested: 
@@ -728,6 +734,7 @@ The user, while looking at all their decks,clicks on the deck's name and attempt
 The user should be expect that their name of their deck will be successfully changed.
 
 ## Test Case ID 82: User Tries to name Deck with another language
+## Platform: N/A
 ### What user Does: 
 The user, while looking at all their decks,clicks on the deck's name and attempts to rename it using symbols commonly used in other languages.
 ### How it is tested: 
@@ -736,6 +743,7 @@ The user, while looking at all their decks,clicks on the deck's name and attempt
 The user should be expect that their name of their deck will be successfully changed.
 
 ## Test Case ID 83: User Opens list of decks with no decks created
+## Platform: N/A
 ### What user Does: 
 The user attempts to look at their decks but have none created as no cards have been scanned
 ### How it is tested: 
@@ -744,6 +752,7 @@ The user attempts to look at their decks but have none created as no cards have 
 The user should expect to see an empty list of decks.
 
 ## Test Case ID 84: User Opens card binder with no cards scanned
+## Platform: N/A
 ### What user Does: 
 The user attempts to look at their card binder but there are no cards scanned.
 ### How it is tested: 
@@ -753,6 +762,7 @@ The user should expect to see an empty binder.
 
 
 ## Test Case ID 85: 10 Users go to a deck they've created concurrently
+## Platform: N/A
 ### What user Does: 
 10 users attempt to look at their own decks at the same time.
 ### How it is tested: 
@@ -762,6 +772,7 @@ Each user should expect no slowdown as the app should get all the user's individ
 
 
 ## Test Case ID 86: 500,000 Users go to a deck they've created concurrently
+## Platform: N/A
 ### What user Does: 
 500,000 users attempt to look at their own decks at the same time.
 ### How it is tested: 
@@ -770,6 +781,7 @@ Each user should expect no slowdown as the app should get all the user's individ
 Each user should expect no slowdown as the app should get all the user's individual cards after the first scan or upon opening the app, so going to their decks should change nothing.
 
 ## Test Case ID 87: 10 Users go to their binders concurrently
+## Platform: N/A
 ### What user Does: 
 10 users attempt to look at their own binders at the same time.
 ### How it is tested: 
@@ -778,6 +790,7 @@ Each user should expect no slowdown as the app should get all the user's individ
 Each user should expect no slowdown as the app should get all the user's individual cards after the first scan or upon opening the app, so going to their binders should change nothing.
 
 ## Test Case ID 88: 500,000 Users go to their binders concurrently
+## Platform: N/A
 ### What user Does: 
 500,000 users attempt to look at their own binders at the same time.
 ### How it is tested: 
@@ -786,6 +799,7 @@ Each user should expect no slowdown as the app should get all the user's individ
 Each user should expect no slowdown as the app should get all the user's individual cards after the first scan or upon opening the app, so going to their binders should change nothing.
 
 ## Test Case ID 89: User Tries to Delete a Deck While offline
+## Platform: N/A
 ### What user Does: 
 While the user is offline, the user goes to their decks and tries to delete a deck.
 ### How it is tested: 
@@ -794,6 +808,7 @@ While the user is offline, the user goes to their decks and tries to delete a de
 The user should expect the deck to be deleted, but the change should not be reflected in the database until the user is back online.
 
 ## Test Case ID 90: User Attempts to see a Specific Card from their album
+## Platform: N/A
 ### What user Does: 
 While the user is in their album/binder, the user clicks on a specific card in their album.
 ### How it is tested: 
@@ -803,6 +818,7 @@ The user should be able to look at that specific card from the album.
 
 
 ## Test Case ID 91: User Attempts to see a Specific Card from their Event Deck
+## Platform: N/A
 ### What user Does: 
 While the user is in one of their Event Decks, the user clicks on a specific card in that Deck.
 ### How it is tested: 
@@ -811,6 +827,7 @@ While the user is in one of their Event Decks, the user clicks on a specific car
 The user should be able to look at that specific card in the deck.
 
 ## Test Case ID 92: User Tries to find doctors in Deck where none exist
+## Platform: N/A
 ### What user Does: 
 While the user is in their deck, they filter the deck to show only doctors, but no doctors have been scanned into the deck.
 ### How it is tested: 
@@ -820,6 +837,7 @@ The user should be shown an empty group, as there are no doctors in that deck.
 
 
 ## Test Case ID 93: User Tries to find Nurses in Deck where none exist
+## Platform: N/A
 ### What user Does: 
 While the user is in their deck, they filter the deck to show only Nurses, but no Nurses have been scanned into the deck.
 ### How it is tested: 
@@ -828,6 +846,7 @@ While the user is in their deck, they filter the deck to show only Nurses, but n
 The user should be shown an empty group, as there are no Nurses in that deck.
 
 ## Test Case ID 94: User Scans QR Code for first card in new deck
+## Platform: N/A
 ### What user Does: 
 When the user is in on the QR scanner, they scan a card while not having a current stay set up.
 ### How it is tested: 
@@ -836,6 +855,7 @@ When the user is in on the QR scanner, they scan a card while not having a curre
 The user should have that card scanned, then put that card in a new deck (which will by default be named as the date the deck was created), which is added to the decklist, which they can then rename, look at, etc. 
 
 ## Test Case ID 95: Admin adds new health care worker with hyphenated/spaced first name but single word last name
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with a hyphen or space, but a single word first name.
 ### How it is tested: 
@@ -844,6 +864,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The first name should be hyphenated in between the spaced areas if it isn't hyphenated already, and the last name should be left in the state we gave it.
 
 ## Test Case ID 96: Admin adds new health care worker with single word first name and hyphenated/spaced last name
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with a hyphen or space, but a single word last name.
 ### How it is tested: 
@@ -852,6 +873,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The first name should be hyphenated in between the spaced areas if it isn't hyphenated already, and the last name should be left in the state we gave it.
 
 ## Test Case ID 97: Admin adds new health care worker with first name w/ Illegal characters (eg: %,$,^,*), and single word last name with legal characters
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with characters that aren't allowed in a name, but a single word last name.
 ### How it is tested: 
@@ -860,6 +882,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should not be accepted; the first name field should be cleared, but the last name field should remain as it was.
 
 ## Test Case ID 98: Admin adds new health care worker with last name w/ Illegal characters (eg: %,$,^,*), and single word first name with legal characters
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a last name with characters that aren't allowed in a name, but a single word first name.
 ### How it is tested: 
@@ -868,6 +891,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should not be accepted; the last name field should be cleared, but the first name field should remain as it was.
 
 ## Test Case ID 99: Admin adds new health care worker with first name w/ other language characters (eg: Chinese, Arabic) but single word English last name
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with foreign language characters, but an English single word last name.
 ### How it is tested: 
@@ -877,6 +901,7 @@ The name should be accepted as given; both fields have acceptable characters.
 
 
 ## Test Case ID 100: Admin adds  new health care worker with last name w/ other language characters (eg: Chinese, Arabic) but single word English first name
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a last name with foreign language characters, but an English single word first name.
 ### How it is tested: 
@@ -885,6 +910,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should be accepted as given; both fields have acceptable characters.
 
 ## Test Case ID 101: Admin adds new health care worker with first name w/ Illegal characters (eg: %,$,^,*), and spaced/hyphenated last name with legal characters
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with characters that aren't allowed, and a Spaced or Hyphenated last name with legal characters.
 ### How it is tested: 
@@ -893,6 +919,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should not be accepted; the first name should be cleared and the last name should be kept there as given.
 
 ## Test Case ID 102: Admin adds new health care worker with last name w/ Illegal characters (eg: %,$,^,*), and spaced/hyphenated first name with legal characters
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a last name with characters that aren't allowed, and a Spaced or Hyphenated first name.
 ### How it is tested: 
@@ -901,6 +928,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should not be accepted; the last name should be cleared and the first name should be kept there as given.
 
 ## Test Case ID 103: Admin adds new health care worker with last name w/ Illegal characters (eg: %,$,^,*), and spaced/hyphenated first name with legal characters
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a last name with characters that aren't allowed, and a Spaced or Hyphenated first name.
 ### How it is tested: 
@@ -909,6 +937,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should not be accepted; the last name should be cleared and the first name should be kept there as given.
 
 ## Test Case ID 104: Admin adds new health care worker with hyphenated/spaced first and last names
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add both a last and first name that is hyphenated/spaced.
 ### How it is tested: 
@@ -917,6 +946,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should be accepted but changed such that there is exactly one hyphen between the spaced words.
 
 ## Test Case ID 105: Admin adds a new health care worker with a single word last and first name
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a simple single word first and last name with no illegal characters
 ### How it is tested: 
@@ -925,6 +955,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should be accepted as is with no changes.
 
 ## Test Case ID 106: Admin adds a new health care worker with a single word last and first name
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a simple single word first and last name with no illegal characters
 ### How it is tested: 
@@ -933,6 +964,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should be accepted as is with no changes.
 
 ## Test Case ID 107: Admin adds a new health care worker with a single word last and first name
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a simple single word first and last name with no illegal characters
 ### How it is tested: 
@@ -941,6 +973,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should be accepted as is with no changes.
 
 ## Test Case ID 108: Admin adds new health care worker with different language character eg: Chinese, Arabic) for first and last name
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a name that uses foreign characters for both the first and last name.
 ### How it is tested: 
@@ -949,6 +982,7 @@ When the admin is adding a new healthcare worker to the database with the admin 
 The name should be accepted as is with no changes.
 
 ## Test Case ID 109: Admin adds new health care worker with Illegal characters for both first and last name
+## Platform: N/A
 ### What user Does: 
 When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a name that uses illegal characters for both the first and last name.
 ### How it is tested: 
@@ -956,8 +990,8 @@ When the admin is adding a new healthcare worker to the database with the admin 
 ### What user should expect: 
 The name should not be accepted and both the first and last name fields should be cleared.
 
-
 ## Test Case ID 110: User tries to Flip card around for more information but no extra information is added
+## Platform: N/A
 ### What user Does: 
 The user clicks the image on a card to see more information for that person, but none is added
 ### How it is tested: 
@@ -965,19 +999,205 @@ The user clicks the image on a card to see more information for that person, but
 ### What user should expect: 
 The card should flip around, but the user should see a see text that says "No Extra Information", and a back button to go back to the front of the card.
 
-## Test Case ID 111: Admin adds new health care worker with different language character eg: Chinese,Arabic) for first and last name
+## Test Case ID 111: User Flips card around for more information and extra information is available
+## Platform: N/A
 ### What user Does: 
-When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add name that uses foreign characters for both the first and last name.
+The user clicks the image on a card to see more information for that person with extra info for that person on the back.
 ### How it is tested: 
 
 ### What user should expect: 
-The name should be accepted as is with no changes.
+The card should flip around and show the user the extra information, and a back button to go to the back of the card.
 
-## Test Case ID 112: Admin adds new health care worker with different language character eg: Chinese,Arabic) for first and last name
+## Test Case ID 112: User tries to sort Binder by occupation but no professionals of that occupation exist in their binder
+## Platform: N/A
 ### What user Does: 
-When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add name that uses foreign characters for both the first and last name.
+The user, while in the binder, tries to sort the binder by a certain occupation, while none of their scanned cards have that profession.
 ### How it is tested: 
 
 ### What user should expect: 
-The name should be accepted as is with no changes.
+The user should be told that the sort can't be done as no professionals of that type exist.
+
+## Test Case ID 113: User tries to filter their album while there are no cards in it
+## Platform: N/A
+### What user Does: 
+The user, while in the binder, tries to filter the binder in some way while there are no cards in it
+### How it is tested: 
+
+### What user should expect: 
+The user should be told that the filter can't be done as there are no cards to do a filter on.
+
+## Test Case ID 114: User Originally wants to rename a deck but later decides against it
+## Platform: N/A
+### What user Does: 
+The user, in the middle of renaming a deck, wishes to go back to the original name
+### How it is tested: 
+
+### What user should expect: 
+The user should be able to click a reset button to reset the name of the Deck and set the name as that.
+
+## Test Case ID 115: User wants to share deck information with another user, but not add the cards in their deck to the album
+## Platform: N/A
+### What user Does: 
+The user, while looking at their decks, want to share the decks with someone else on a different account
+### How it is tested: 
+
+### What user should expect: 
+The user should be allowed to select decks that can be shared, and then specify the account that they would like to give access to seeing these decks.
+
+## Test Case ID 116: User wants to share Album information with another user, but not deck information
+## Platform: N/A
+### What user Does: 
+The user, while looking at their album, wants to share the album with someone else on a different account
+### How it is tested: 
+
+### What user should expect: 
+The user should be allowed to share their entire album, then specify the account that they would like to give access to see their album.
+
+## Test Case ID 117: User wants to share both deck and album information with another user
+## Platform: N/A
+### What user Does: 
+The user wants to share both their deck and album information with another user
+### How it is tested: 
+
+### What user should expect: 
+The user should be allowed to share their entire album and whatever decks they select, then specify the account that they would like to give access to see their album and the selected decks.
+
+## Test Case ID 118: Admin wants to change the picture for a professional
+## Platform: N/A
+### What user Does: 
+An admin goes into the admin privileges and goes into the update professionals tab, then searches the name of the professional to get a set of possible professionals to change, then selects the correct one to update the professional's picture
+### How it is tested: 
+
+### What user should expect: 
+An admin should be able to change or update the picture successfully assuming the new picture follows the same restrictions as the old one (size, type, etc).
+
+## Test Case ID 119: Admin wants to change the picture for a professional
+## Platform: N/A
+### What user Does: 
+An admin goes into the admin privileges and goes into the update professionals tab, then searches the name of the professional to get a set of possible doctors to change, then selects the correct one to get the picture field to update
+### How it is tested: 
+
+### What user should expect: 
+An admin should be able to change or update the picture successfully assuming the new picture follows the same restrictions as the old one (size, type, etc). The QR should be updated accordingly.
+
+## Test Case ID 120: Admin wants to re-access QR image to replace old QR image on name-tag
+## Platform: N/A
+### What user Does: 
+An admin goes into the admin privileges and goes into the get QR tab, then searches the name of the professional to get a set of possible doctors to get a QR from, then selects a possible one and confirms that is the QR they want.
+### How it is tested: 
+
+### What user should expect: 
+An admin should be able to successfully get the new QR image to print or otherwise replace it.
+
+
+## Test Case ID 121: Admin wants to change last name of a professional
+## Platform: N/A
+### What user Does: 
+An admin goes into the admin privileges and goes into the update professionals tab, then searches the name of the professional to get a set of possible doctors to change, then selects the correct one to get the last name field to update
+### How it is tested: 
+
+### What user should expect: 
+An admin should be able to change or update a professional's last name successfully assuming the new last name follows the same restrictions (no illegal characters). The QR should be updated accordingly.
+
+## Test Case ID 121: Admin wants to change last name of a professional
+## Platform: N/A
+### What user Does: 
+An admin goes into the admin privileges and goes into the update professionals tab, then searches the name of the professional to get a set of possible doctors to change, then selects the correct one to get the last name field to update
+### How it is tested: 
+
+### What user should expect: 
+An admin should be able to change or update a professional's last name successfully assuming the new last name follows the same restrictions (no illegal characters). The QR should be updated accordingly.
+
+## Test Case ID 122: User creates new deck and immediately ends stay
+## Platform: N/A
+### What user Does: 
+The user scans a card to create a new deck, then immediately ends the stay
+### How it is tested: 
+
+### What user should expect: 
+The user should expect to see a deck with only one card in it.
+
+## Test Case ID 123: Header Component of Card renders correctly with the proper title value
+## Platform: N/A
+### What user Does: 
+The user goes to the card and shows the header of that card
+### How it is tested: 
+ This is tested in Jest using enzyme shallow rendering and setting the title prop to a test value, such as 'Test'.
+### What user should expect: 
+The user should expect the Header component to render properly with the expected title value.
+
+## Test Case ID 123: CardDetail Component of Card renders correctly
+## Platform: N/A
+### What user Does: 
+The user goes to look at a card
+### How it is tested: 
+ This is tested in Jest using enzyme shallow rendering of the component, with a bunch of test values for each part of the card.
+### What user should expect: 
+The user should expect this component to render properly,with each piece of the card being the value they expect.
+
+## Test Case ID 124: CardDetail Component of Card renders correctly
+## Platform: N/A
+### What user Does: 
+The user goes to look at a card
+### How it is tested: 
+This is tested in Jest using enzyme shallow rendering of the component, with a bunch of test values for each part of the card.
+### What user should expect: 
+The user should expect this component to render properly,with each piece of the card being the value they expect.
+
+## Test Case ID 125: CardStyle component renders properly
+## Platform: N/A
+### What user Does: 
+The user goes to look at a card
+### How it is tested: 
+This is tested in Jest using enzyme shallow rendering of the component
+### What user should expect: 
+The user should expect this component to render properly and the component to be styled depending on the card style.
+
+## Test Case ID 126: The Button Component for the Card renders properly with the proper text value
+## Platform: N/A
+### What user Does: 
+The user goes to the card which has a button which goes to the doctor's link.
+### How it is tested: 
+This is tested in Jest using enzyme shallow rendering of the component with a test text value which is checked against the other value.
+### What user should expect: 
+The user should expect the button to render properly and the text value should be shown and rendered properly.
+
+## Test Case ID 127: The Button Component for the Card renders properly with the proper text value
+## Platform: N/A
+### What user Does: 
+The user goes to the card which has a button which goes to the doctor's link.
+### How it is tested: 
+This is tested in Jest using enzyme shallow rendering of the component with a test text value which is checked against the other value.
+### What user should expect: 
+The user should expect the button to render properly and the text value should be shown and rendered properly.
+
+## Test Case ID 128: The CardsList component renders properly
+## Platform: N/A
+### What user Does: 
+The user goes to a deck or the album which has a list of cards.
+### How it is tested: 
+This is tested in Jest using enzyme shallow rendering of the component.
+### What user should expect: 
+The user should expect the card list to render properly and to properly see a list of cards.
+
+## Test Case ID 129: The Button Component responds to events for functions when onPress is activated by pressing the button
+## Platform: N/A
+### What user Does: 
+The user clicks a button to get something to happen.
+### How it is tested: 
+This is tested in Jest by mocking the TouchableHighlight component, where all the button work is done, and creating a mock or spy function that is called when onPress is called. We then make sure that when we call the onPress function, the spy properly shows that we have called it.
+### What user should expect: 
+The user should expect the button to properly respond to their press.
+
+## Test Case ID 130: Each item in the Card created by the CardDetail component is put into the card properly
+## Platform: N/A
+### What user Does: 
+The user goes to a card and expects a card to have all the values one would expect from that card
+### How it is tested: 
+This is tested in Jest by using Enzyme to create a full DOM mount of the card, then calling the card's props and checking that all the props are equal to the values we expect them to be (in this case, the test values we set)
+### What user should expect: 
+The user should expect each value to be the value they expect the card to have, and nothing strange should be in the card.
+
+
+
 
