@@ -14,6 +14,11 @@ File: CardDetail.test.js
 * Then it attempts to render it.
 * If the card is defined and what is rendered is exactly what the snapshot specifies it was a success.
 
+### CardSectionStyle - renders correctly
+File: CardSectionStyle.test.js
+* A snapshot test to see if a particular section of a card renders as expected.
+* If what is rendered is exactly what the snapshot specifies it was a success.
+
 ## Functional Tests:
 
 ### Button - Button Press works
