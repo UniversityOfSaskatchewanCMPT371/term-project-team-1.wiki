@@ -19,6 +19,21 @@ File: CardSectionStyle.test.js
 * A snapshot test to see if a particular section of a card renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
+### CardsList - renders correctly
+File: CardsList.test.js
+* A snapshot test to see if a list of cards renders as expected.
+* If what is rendered is exactly what the snapshot specifies it was a success.
+
+### CardStyle - renders correctly
+File: CardStyle.test.js
+* A snapshot test to see if the form a card takes renders as expected.
+* If what is rendered is exactly what the snapshot specifies it was a success.
+
+### Header - renders correctly
+File: Header.test.js
+* A snapshot test to see if the Header renders as expected.
+* If what is rendered is exactly what the snapshot specifies it was a success.
+
 ## Functional Tests:
 
 ### Button - Button Press works
