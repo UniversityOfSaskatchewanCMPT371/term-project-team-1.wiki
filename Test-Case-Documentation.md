@@ -799,4 +799,185 @@ While the user is in their album/binder, the user clicks on a specific card in t
 ### How it is tested: 
 
 ### What user should expect: 
-The user should be able to look at that specific card.
+The user should be able to look at that specific card from the album.
+
+
+## Test Case ID 91: User Attempts to see a Specific Card from their Event Deck
+### What user Does: 
+While the user is in one of their Event Decks, the user clicks on a specific card in that Deck.
+### How it is tested: 
+
+### What user should expect: 
+The user should be able to look at that specific card in the deck.
+
+## Test Case ID 92: User Tries to find doctors in Deck where none exist
+### What user Does: 
+While the user is in their deck, they filter the deck to show only doctors, but no doctors have been scanned into the deck.
+### How it is tested: 
+
+### What user should expect: 
+The user should be shown an empty group, as there are no doctors in that deck.
+
+
+## Test Case ID 93: User Tries to find Nurses in Deck where none exist
+### What user Does: 
+While the user is in their deck, they filter the deck to show only Nurses, but no Nurses have been scanned into the deck.
+### How it is tested: 
+
+### What user should expect: 
+The user should be shown an empty group, as there are no Nurses in that deck.
+
+## Test Case ID 93: User Scans QR Code for first card in new deck
+### What user Does: 
+When the user is in on the QR scanner, they scan a card while not having a current stay set up.
+### How it is tested: 
+
+### What user should expect: 
+The user should have that card scanned, then put that card in a new deck (which will by default be named as the date the deck was created), which is added to the decklist, which they can then rename, look at, etc. 
+
+## Test Case ID 94: Admin adds new health care worker with hyphenated/spaced first name but single word last name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with a hyphen or space, but a single word first name.
+### How it is tested: 
+
+### What user should expect: 
+The first name should be hyphenated in between the spaced areas if it isn't hyphenated already, and the last name should be left in the state we gave it.
+
+## Test Case ID 95: Admin adds new health care worker with single word first name and hyphenated/spaced last name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with a hyphen or space, but a single word last name.
+### How it is tested: 
+
+### What user should expect: 
+The first name should be hyphenated in between the spaced areas if it isn't hyphenated already, and the last name should be left in the state we gave it.
+
+## Test Case ID 96: Admin adds new health care worker with first name w/ Illegal characters (eg: %,$,^,*), and single word last name with legal characters
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with characters that aren't allowed in a name, but a single word last name.
+### How it is tested: 
+
+### What user should expect: 
+The name should not be accepted; the first name field should be cleared, but the last name field should remain as it was.
+
+## Test Case ID 97: Admin adds new health care worker with last name w/ Illegal characters (eg: %,$,^,*), and single word first name with legal characters
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a last name with characters that aren't allowed in a name, but a single word first name.
+### How it is tested: 
+
+### What user should expect: 
+The name should not be accepted; the last name field should be cleared, but the first name field should remain as it was.
+
+## Test Case ID 98: Admin adds new health care worker with first name w/ other language characters (eg: Chinese, Arabic) but single word English last name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with foreign language characters, but an English single word last name.
+### How it is tested: 
+
+### What user should expect: 
+The name should be accepted as given; both fields have acceptable characters.
+
+
+## Test Case ID 99: Admin adds  new health care worker with last name w/ other language characters (eg: Chinese, Arabic) but single word English first name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a last name with foreign language characters, but an English single word first name.
+### How it is tested: 
+
+### What user should expect: 
+The name should be accepted as given; both fields have acceptable characters.
+
+## Test Case ID 100: Admin adds new health care worker with first name w/ Illegal characters (eg: %,$,^,*), and spaced/hyphenated last name with legal characters
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a first name with characters that aren't allowed, and a Spaced or Hyphenated last name with legal characters.
+### How it is tested: 
+
+### What user should expect: 
+The name should not be accepted; the first name should be cleared and the last name should be kept there as given.
+
+## Test Case ID 100: Admin adds new health care worker with last name w/ Illegal characters (eg: %,$,^,*), and spaced/hyphenated first name with legal characters
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a last name with characters that aren't allowed, and a Spaced or Hyphenated first name.
+### How it is tested: 
+
+### What user should expect: 
+The name should not be accepted; the last name should be cleared and the first name should be kept there as given.
+
+## Test Case ID 101: Admin adds new health care worker with last name w/ Illegal characters (eg: %,$,^,*), and spaced/hyphenated first name with legal characters
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a last name with characters that aren't allowed, and a Spaced or Hyphenated first name.
+### How it is tested: 
+
+### What user should expect: 
+The name should not be accepted; the last name should be cleared and the first name should be kept there as given.
+
+## Test Case ID 102: Admin adds new health care worker with hyphenated/spaced first and last names
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add both a last and first name that is hyphenated/spaced.
+### How it is tested: 
+
+### What user should expect: 
+The name should be accepted but changed such that there is exactly one hyphen between the spaced words.
+
+## Test Case ID 103: Admin adds a new health care worker with a single word last and first name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a simple single word first and last name with no illegal characters
+### How it is tested: 
+
+### What user should expect: 
+The name should be accepted as is with no changes.
+
+## Test Case ID 104: Admin adds a new health care worker with a single word last and first name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a simple single word first and last name with no illegal characters
+### How it is tested: 
+
+### What user should expect: 
+The name should be accepted as is with no changes.
+
+## Test Case ID 105: Admin adds a new health care worker with a single word last and first name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a simple single word first and last name with no illegal characters
+### How it is tested: 
+
+### What user should expect: 
+The name should be accepted as is with no changes.
+
+## Test Case ID 106: Admin adds new health care worker with different language character eg: Chinese, Arabic) for first and last name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a name that uses foreign characters for both the first and last name.
+### How it is tested: 
+
+### What user should expect: 
+The name should be accepted as is with no changes.
+
+## Test Case ID 107: Admin adds new health care worker with Illegal characters for both first and last name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add a name that uses illegal characters for both the first and last name.
+### How it is tested: 
+
+### What user should expect: 
+The name should not be accepted and both the first and last name fields should be cleared.
+
+
+## Test Case ID 108: User tries to Flip card around for more information but no extra information is added
+### What user Does: 
+The user clicks the image on a card to see more information for that person, but none is added
+### How it is tested: 
+
+### What user should expect: 
+The card should flip around, but the user should see a see text that says "No Extra Information", and a back button to go back to the front of the card.
+
+## Test Case ID 109: Admin adds new health care worker with different language character eg: Chinese,Arabic) for first and last name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add name that uses foreign characters for both the first and last name.
+### How it is tested: 
+
+### What user should expect: 
+The name should be accepted as is with no changes.
+
+## Test Case ID 110: Admin adds new health care worker with different language character eg: Chinese,Arabic) for first and last name
+### What user Does: 
+When the admin is adding a new healthcare worker to the database with the admin privileges panel, they add name that uses foreign characters for both the first and last name.
+### How it is tested: 
+
+### What user should expect: 
+The name should be accepted as is with no changes.
+
