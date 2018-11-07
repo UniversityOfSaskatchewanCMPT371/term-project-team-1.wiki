@@ -1,1 +1,0 @@
-The link to our updated transition coverage graph is 
