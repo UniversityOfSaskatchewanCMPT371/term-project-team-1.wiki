@@ -15,6 +15,8 @@ This document explains the project structure of the codebase.
   - [React-Native-Config](https://github.com/luggit/react-native-config) to manage envionments.
   - [React-Native-Navigation](https://wix.github.io/react-native-navigation/#/) native navigation library.
   - [React-Native-Localization](https://github.com/stefalda/ReactNativeLocalization) for string localization.
+  - [React-Native-Router-Flux](https://github.com/aksonov/react-native-router-flux) for navigation of the application.
+  - [lodash](https://www.npmjs.com/package/lodash) allows react-native to render/read objects.
   - [Redux](https://redux.js.org/) for state management.
   - [Recompose](https://github.com/acdlite/recompose) for utilities.
   - [Redux-Persist](https://github.com/rt2zz/redux-persist) as persistance layer.
