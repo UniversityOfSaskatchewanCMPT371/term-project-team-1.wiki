@@ -175,7 +175,7 @@ both of these are tests for the database to show they work
 **What Happened:** The button works, but it's functionality isn't perfect: Currently, the button saves any card made, whether or not the fields are legal. **Test failed**: Many components of this button are looking perfect for automated tests in future!
 
 ### Test 13: Enter Non-English Characters in email field
-**Variables:** email: شجرة البلوط @test.com password:dragon 
+**Variables:**** email:** شجرة البلوط @test.com **password:**dragon 
 
 **What was done:** In the login scene, we click the login button with a name with Arabic email and a standard English password inputted.
 
