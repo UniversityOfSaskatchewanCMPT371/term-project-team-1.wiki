@@ -164,8 +164,7 @@ both of these are tests for the database to show they work
 
 **What Happened:** Button is working as expected and the user is successfully taken to the form screen.
 
-
-**Test: 12** Save Button Works Expectedly
+### **Test: 12** Save Button Works Expectedly
 **Variables:** None
 
 **What was done:** When the user is in the form to add the card, they press the save button to save the professional being added.
