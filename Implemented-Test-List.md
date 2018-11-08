@@ -1,4 +1,7 @@
 # Currently Implemented Tests (ID3)
+Note: due to the merge of react-redux, none of the non-manual tests actually work despite being implemented properly/mostly properly (CardDetail needs to be changed to ShowCard, for example, and probably needs slight changes to work, but the idea is still the same)
+
+**All tests are found in the <rootfolder>/src/__tests__ ,where <rootfolder> is whatever folder the git pulls the entire project to.**
 
 ## UI Tests:
 
@@ -56,5 +59,60 @@ File: CardDetail.test.js
 
 
 ## Manual Tests:
+
+### Test: Logging in without using an email (just a user name)
+Variables: email: Username
+What was done: In the log in screen, type in no email but a Username instead with a password.
+Expectation: Fail to login
+What Happened: Failed to login
+
+### Test: try to log in with valid Email that has already been registered with a valid password
+Variables:  A Valid email and password; for this example the email is test@test.com and the password was password
+What was done: In the log in screen, type in test@test.com into the email area and password into the password area.
+both of these are tests for the database to show they work
+Expectation: successfully login
+What Happened:  Successfully logged in
+
+### Test: try to log in with an already registered email with the wrong password
+Variables:  User: test@test.com , password:123
+What was done: In the log in screen, type in test@test.com into the email area and 123 instead of password into the password area.
+Expectation:  To not be allowed to log in, to fail with an error
+What Happened:  The user was not able to login,was told the login was invalid.
+
+### Test: try to sign in with an email that hasn't been yet been registered or put into the database
+Variables: User: molham@kaadan.com password: password
+What was done: In the log in screen, type in molham@kaadan into the email area and password into the password area.
+(As this was done, if you wanted to manually test this you would have to explicitly go into the database and find an account that wasn't added and add it: ie: email: test2@test.org with password: qwerty)
+Expectation: The email is put into the database with the password given, the user is created with that email and password
+What Happened:  The user goes to the next screen with no cards added, showing they are now in the app and the user has been added to the database
+
+### Test: Tap on a small sub-card/card preview to show the info of the full card
+Variables None (directly)
+What was done: After the user logs in, they will be taken to a set of cards (if they have any cards added). When in this screen with a 'card preview' in it, we will test that we can go to the card by pressing it.
+Expectation: Go to a new screen with more info on the card.
+What Happened: Went to new screen for the full card
+
+### Test: Add a card with symbols in the text fields
+Variables: name: "Okay!" bio: "I am okay!" pro: "Doctor"
+What was done: After the user logs in, they will be taken to a set of cards (if they have any cards added). In this area there is a button they can click to add professionals. In this, we fill in the fields, such as the profession, the bio of the person, and their name. We will add "Okay!" as the name, with some filler info and press the button to save the professional.
+Expectation: This Professional should not be allowed as we should not have symbols in names.
+What Happened: The card was created and no error was thrown, **Test failed**: this is worth automated testing in future milestones!
+
+### Test: Click on login without adding anything
+Variables:  None
+What was done: In the login
+Expectation: login to fail
+What Happened:  Login fails
+
+
+### Test: Adding a card with all correct information
+Variables: name: Ruth, bio: I have a wonderful husband, three lovely children and a super awesome dog,
+Expectation: Show the card in the list view
+What Happened: Displays that card into the view
+
+### Test: Create a card with no info
+Variables: None
+Expectation: Supposed to state that there are missing fields
+What Happened:  Creates the card and takes up space on the screen with nothing written in it, test failed
 
 ## Other Tests:
