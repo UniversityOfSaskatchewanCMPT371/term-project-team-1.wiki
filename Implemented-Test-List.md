@@ -147,7 +147,7 @@ both of these are tests for the database to show they work
 **What Happened:** The card is created and takes up space on the screen with nothing written in it; if we click it, it has no items in it (other then doctor) but fields still show up and take space. **Test failed**: This is worth automated testing in future milestones!
 
 ### Test 10: Make sure Login button click works!
-**Variables: **None
+**Variables:**None
 
 **What was done:** On the Login screen, there is a login button; To test we press the button on the login screen to make sure it does the right functionality 
 
