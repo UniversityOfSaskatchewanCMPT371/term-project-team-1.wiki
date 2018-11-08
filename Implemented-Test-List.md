@@ -146,4 +146,61 @@ both of these are tests for the database to show they work
 
 **What Happened:** The card is created and takes up space on the screen with nothing written in it; if we click it, it has no items in it (other then doctor) but fields still show up and take space. **Test failed**: This is worth automated testing in future milestones!
 
+### Test 10: Make sure Login button click works!
+**Variables: **None
+
+**What was done:** On the Login screen, there is a login button; To test we press the button on the login screen to make sure it does the right functionality 
+
+**Expectation:** The button should not allow users to login if the sign in is illegal (password incorrect, not an email, nothing put, no email put) and the user should be able to sign in if legal (either a new account is created and logged in, or an already registered account is logged in) on press.
+
+**What Happened:** All these expected functionalities are working as expected (illegal sign ins aren't allowed, legal ones are.)
+
+### Test 11: Add Button Works Expectedly
+**Variables:** None
+
+**What was done:** On the card-preview list screen after logging in, there is an add button; To test we press the button on the add screen to make sure it takes us to the page to actually add a new professional. 
+
+**Expectation:** On pressing the button, the user is moved to the form to fill out information of the professional.
+
+**What Happened:** Button is working as expected and the user is successfully taken to the form screen.
+
+
+**Test: 12** Save Button Works Expectedly
+**Variables:** None
+
+**What was done:** When the user is in the form to add the card, they press the save button to save the professional being added.
+
+**Expectation:** If the user is legal, the card should be saved and added; if the card is missing required fields or one of the required fields is illegal in some way, the card should not be saved
+
+**What Happened:** The button works, but it's functionality isn't perfect: Currently, the button saves any card made, whether or not the fields are legal. **Test failed**: Many components of this button are looking perfect for automated tests in future!
+
+### Test 13: Enter Non-English Characters in email field
+**Variables:** email: شجرة البلوط @test.com password:dragon 
+
+**What was done:** In the login scene, we click the login button with a name with Arabic email and a standard English password inputted.
+
+**Expectation:** Expect the user to be created or logged in if they are already in the database
+
+**What Happened:** The Arabic text cannot even be inputted into the login field for the screen in the emulator **Test failed** This would be good to add automated tests both UI and functionally to see if it's a functional problem or a problem with the UI.
+
+### Test 14: Drop down for doctors or other professions
+**Variables:** None
+
+**What was done:** In the form to add a professional, Press the drop down menu for professions to check to make sure the drop down has all the values and that they can be changed.
+
+**Expectation:** Displays all options for professionals, and each option can be clicked to change the profession
+
+**What Happened:** Does actually display all options when clicked, and when clicked on a specific profession again, does select the right profession.
+
+### Test 15: Create a card with 'Other' Profession
+**Variables:** **name:** "Jeff", **bio:** "I love to play the guitar and sit with my 3 cats", **pro:** "Other"
+
+**What was done:** After the user logs in, they will be taken to a set of cards (if they have any cards added). In this area there is a button they can click to add professionals. In this, we fill in the fields, such as the profession, the bio of the person, and their name. We will add "Jeff" as the name, with the given bio inserted and instead of using the default "Doctor" Profession, we use the "Other" profession.
+
+**Expectation:** The card is added and shown in the mini-card list view, and when we click the card it has all the information.
+
+**What Happened:** Displays that card into the view, and when clicked shows all the information, including the "Other" Profession.
+
+
+
 ## Other Tests:
