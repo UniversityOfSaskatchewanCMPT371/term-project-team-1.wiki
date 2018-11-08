@@ -60,7 +60,7 @@ File: CardDetail.test.js
 
 ## Manual Tests:
 
-### Test: Logging in without using an email (just a user name)
+### Test 1: Logging in without using an email (just a user name)
 **Variables:** **email**: Username **password**: 123
 
 **What was done:** In the log in screen, type in no email but a Username instead with a password.
@@ -69,7 +69,7 @@ File: CardDetail.test.js
 
 **What Happened:** Failed to login
 
-### Test: try to log in with valid Email that has already been registered with a valid password
+### Test 2: try to log in with valid Email that has already been registered with a valid password
 **Variables:** A Valid email and password; for this example; **email:** test@test.com and **password:** password
 
 **What was done:** In the log in screen, type in test@test.com into the email area and password into the password area.
@@ -79,7 +79,7 @@ both of these are tests for the database to show they work
 
 **What Happened:**  Successfully logged in
 
-### Test: try to log in with an already registered email with the wrong password
+### Test 3: try to log in with an already registered email with the wrong password
 **Variables:**  **User:** test@test.com , **password:** 123
 
 **What was done:** In the log in screen, type in test@test.com into the email area and 123 instead of password into the password area.
@@ -88,7 +88,7 @@ both of these are tests for the database to show they work
 
 **What Happened:**  The user was not able to login,was told the login was invalid.
 
-### Test: try to sign in with an email that hasn't been yet been registered or put into the database
+### Test 4: try to sign in with an email that hasn't been yet been registered or put into the database
 **Variables:** **email:** molham@kaadan.com **password:** password
 
 **What was done:** In the log in screen, type in molham@kaadan into the email area and password into the password area.
@@ -98,7 +98,7 @@ both of these are tests for the database to show they work
 
 **What Happened:**  The user goes to the next screen with no cards added, showing they are now in the app and the user has been added to the database
 
-### Test: Tap on a small sub-card/card preview to show the info of the full card
+### Test 5: Tap on a small sub-card/card preview to show the info of the full card
 
 **Variables:** None (directly)
 
@@ -108,7 +108,7 @@ both of these are tests for the database to show they work
 
 **What Happened:** Went to new screen for the full card
 
-### Test: Add a card with symbols in the text fields
+### Test 6: Add a card with symbols in the text fields
 **Variables:** **name:** "Okay!" **bio:** "I am okay!" **pro:** "Doctor"
 
 **What was done:** After the user logs in, they will be taken to a set of cards (if they have any cards added). In this area there is a button they can click to add professionals. In this, we fill in the fields, such as the profession, the bio of the person, and their name. We will add "Okay!" as the name, with some filler info and press the button to save the professional.
@@ -117,29 +117,33 @@ both of these are tests for the database to show they work
 
 **What Happened:** The card was created and no error was thrown, **Test failed**: this is worth automated testing in future milestones!
 
-### Test: Click on login without adding anything
+### Test 7: Click on login without adding anything
 **Variables:**  None
 
-**What was done:** In the login
+**What was done:** In the login scene, we click the login button without entering either an email or password.
 
-**Expectation:** login to fail
+**Expectation:** We expect the login to fail and to be told it fails and to not go past the login screen
 
-**What Happened:**  Login fails
+**What Happened:**  The login fails, the user is told it was an invalid login and user is kept on the login screen.
 
 
-### Test: Adding a card with all correct information
+### Test 8: Adding a card with all correct information
 **Variables:** **name:** "Ruth", **bio:** "I have a wonderful husband, three lovely children and a super awesome dog", 
 **pro:** "Doctor"
 
-**Expectation:** Show the card in the list view
+**What was done:** After the user logs in, they will be taken to a set of cards (if they have any cards added). In this area there is a button they can click to add professionals. In this, we fill in the fields, such as the profession, the bio of the person, and their name. We will add "Ruth" as the name, with the given bio inserted and the default profession chosen.
+
+**Expectation:** The card is added and shown in the mini-card list view, and when we click the card it has all the information.
 
 **What Happened:** Displays that card into the view
 
-### Test: Create a card with no info
+### Test 9: Create a card with no info
 **Variables:** None
 
-**Expectation:** Supposed to state that there are missing fields
+**What was done:** After the user logs in, they will be taken to a set of cards (if they have any cards added). In this area there is a button they can click to add professionals. In this, we do not fill in any fields and simply push the 'add' button.
 
-**What Happened:**  Creates the card and takes up space on the screen with nothing written in it, test failed
+**Expectation:** The card should not be made, and should state that there are missing fields, specifically the Name field.
+
+**What Happened:** The card is created and takes up space on the screen with nothing written in it; if we click it, it has no items in it (other then doctor) but fields still show up and take space. **Test failed**: This is worth automated testing in future milestones!
 
 ## Other Tests:
