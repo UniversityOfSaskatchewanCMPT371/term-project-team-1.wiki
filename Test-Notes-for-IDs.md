@@ -9,6 +9,9 @@ _-- For your sanity and mine --_
 
 **Similarly, as the App 'Object' in index.js is not a custom made component, and Enzyme seems to not have compatibility with testing it in the usual shallow-copy method you would use to do render testing of objects, so I have not been able to test it automatically. It does render properly, as you will see by opening the app on your phone or on an emulator of some fashion. I will look to do further research on how to handle these default pages/objects (as the react-native-render function didn't seem to work either, maybe I just wrote it poorly) and automate this test, as I am certain it's possible.**
 
+# Test Notes for ID3:
+**There **
+
 # To Run Tests:
 **Note: You will need to use a command line/terminal of some sort to run the tests. If you don't have them installed, npm or yarn installers will be required to run test functionality.**
 
