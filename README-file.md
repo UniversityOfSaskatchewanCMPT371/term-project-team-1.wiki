@@ -77,17 +77,17 @@ Running tests simply rquires you to type `yarn test` at the command line on the 
 ## Authors
 
 * **Molham Kaadan** - *Development Lead*
-* **Jesse Rathy** - *Testing Lead*
-* **Jay Pineda** - *Buildmaster*
 * **Austin Peters** - *Risk Manager*
+* **Jay Pineda** - *Buildmaster*
+* **Jesse Rathy** - *Testing Lead*
 * **Ikram Salim** - *Project Manager*
 
-We can be contacted via email on the links below:
+We can be contacted via email on the links below:  
 [Kaadan] • [Peters] • [Pineda] • [Rathy] • [Salim]
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE.md](./LICENSE.md) file for details
+This project is licensed under the MIT License - see the [LICENSE.md](../LICENSE.md) file for details
 
 [//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
 
