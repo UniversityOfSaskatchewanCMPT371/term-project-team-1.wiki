@@ -2,6 +2,8 @@
 
 Currently, patients have to rely on themselves to keep track of whom they see. Due to the large volume of health personnel that they encounter during their hospital stay, there is a need to simplify this process. Our application provides an engaging way for patients to keep track of their health care providers. 
 
+This wiki contains additional information about the project and the codebase that are not necessarily needed to be on the README file.
+
 ## Base dependencies
   - [axios](https://github.com/axios/axios) for networking.
   - [PropTypes](https://github.com/facebook/prop-types) to type-check our components exposed propperties.
