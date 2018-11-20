@@ -1,6 +1,6 @@
 ## Overview
-[Home](../)  
-[Early Project Definition](../Project-Description-of-Incremental-Deliverable-1)  
+[Home](./)  
+[Early Project Definition](./Project-Description-of-Incremental-Deliverable-1)  
 [Development Workflow](../Development:-Workflow)  
 [Risk Analysis](../Risk-Management-Doc)
 
