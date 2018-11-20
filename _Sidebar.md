@@ -1,27 +1,27 @@
 ## Overview
 [Home](./)  
-[Early Project Definition](./Project-Description-of-Incremental-Deliverable-1)  
-[Development Workflow](../Development:-Workflow)  
-[Risk Analysis](../Risk-Management-Doc)
+[Early Project Definition](./Early-Project-Definition)  
+[Development Workflow](./Development:-Workflow)  
+[Risk Analysis](./Risk-Management-Doc)
 
 ## Architecture
-[UML Diagram](../UML-Diagram)  
-[Transition Coverage Graph](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Transition-Coverage-Graph)  
-[Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Requirements-Document)  
+[UML Diagram](./UML-Diagram)  
+[Transition Coverage Graph](./Transition-Coverage-Graph)  
+[Requirements Document](./Requirements-Document)  
 
 ## Testing
-[Test Case Documentation](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Test-Case-Documentation)  
-[Implemented Test List](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Implemented-Test-List)  
-[Test Matrix](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Test-Matrix)  
-[Test Notes](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Test-Notes-for-IDs)
+[Test Case Documentation](./Test-Case-Documentation)  
+[Implemented Test List](./Implemented-Test-List)  
+[Test Matrix](./Test-Matrix)  
+[Test Notes](./Test-Notes-for-IDs)
 
 ## Documentation
-[Team Timesheet](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Timesheet)  
-[Milestones](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Milestones-Document)  
-[Mini-Milestones](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Mini-Milestones)  
+[Team Timesheet](./Timesheet)  
+[Milestones](./Milestones-Document)  
+[Mini-Milestones](./Mini-Milestones)  
 [Low-fidelity Prototype](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Prototype)
 
 ## Minutes
-[Stakeholder Meetings](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Second-Stakeholder-Meeting-Write-Up)  
+[Stakeholder Meetings](./Minutes-of-Stakeholder-Meetings)  
 ID Presentations (coming soon)  
-[Inspections](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Inspections)
+[Inspections](./Inspections)
