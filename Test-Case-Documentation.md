@@ -1,5 +1,3 @@
-# Test Case Documentation
-
 This test case documentation is meant to be used as a more in depth understanding of each of the test cases in the text matrix; it is a supplementary document, but should give you enough of an idea of each test case, an idea of the test protocol for each test, and what the expected result of the test should be (as well as what the user should expect in the final application). This document is **subject to change** as requirements are expanded and solidified, and tests will be slightly modified or added as the project continues.
 
 ##  Test Case ID 1: Scanning of a QR code that is in the database using Android
