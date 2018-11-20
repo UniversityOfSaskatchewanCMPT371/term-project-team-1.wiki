@@ -2,24 +2,6 @@
 
 Currently, patients have to rely on themselves to keep track of whom they see. Due to the large volume of health personnel that they encounter during their hospital stay, there is a need to simplify this process. Our application provides an engaging way for patients to keep track of their health care providers. 
 
-## Usage
-- Clone the repo to a local directory:  
-`git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1.git healthdeck`
-- Go to your project's root folder and run `npm install`.
-- Create a `.env` file to store all your configuration constants. Remember to not commit this file, since it can store sensible information of your product.
-- Run `react-native run-ios` or `react-native run-android` to start your application!
-
-## Testing
-Testing is handled by Jest. Running the test suites simply require typing `yarn test` on the console at the root folder. 
-
-## Prerequisites
-- Node > 7 and npm (Recommended: Use [nvm](https://github.com/creationix/nvm))
-- Watchman `brew install watchman`
-- React Native CLI `npm install -g react-native-cli`
-- XCode > 9
-- [JDK > 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-- [Android Studio and Android SDK](https://developer.android.com/studio/index.html)
-
 ## Base dependencies
   - [axios](https://github.com/axios/axios) for networking.
   - [PropTypes](https://github.com/facebook/prop-types) to type-check our components exposed propperties.
