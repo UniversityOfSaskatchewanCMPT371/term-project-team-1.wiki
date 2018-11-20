@@ -23,5 +23,5 @@
 
 ## Minutes
 [Stakeholder Meetings](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Second-Stakeholder-Meeting-Write-Up)  
-Incremental Deliverable Presentations (coming soon)  
+ID Presentations (coming soon)  
 [Inspections](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Inspections)
