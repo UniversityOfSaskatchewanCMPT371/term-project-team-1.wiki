@@ -1,11 +1,11 @@
 ## Overview
-[Home](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki)  
-[Early Project Definition](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Project-Description-of-Incremental-Deliverable-1)  
-[Development Workflow](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Development:-Workflow)  
-[Risk Analysis](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Risk-Management-Doc)
+[Home](../)  
+[Early Project Definition](../Project-Description-of-Incremental-Deliverable-1)  
+[Development Workflow](../Development:-Workflow)  
+[Risk Analysis](../Risk-Management-Doc)
 
 ## Architecture
-[UML Diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/UML-Diagram)  
+[UML Diagram](../UML-Diagram)  
 [Transition Coverage Graph](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Transition-Coverage-Graph)  
 [Requirements Document](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Requirements-Document)  
 
