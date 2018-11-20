@@ -72,7 +72,7 @@ HealthDeck requires these tools for development:
 
 ## Running the tests
 
-Running tests simply requires you to type `yarn test` at the command line on the root directory. Simple! 
+Testing is handled by Jest. Running the test suites simply require typing `yarn test` on the console at the root folder. Simple! 
 
 ### Coverage Testing
 
