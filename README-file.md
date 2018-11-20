@@ -34,9 +34,6 @@
     <img src="https://img.shields.io/github/license/UniversityOfSaskatchewanCMPT371/term-project-team-1.svg"
       alt="Stars" />
   </a>
-
-
-
 </div>
 
 ## Overview
@@ -46,21 +43,15 @@ HealthDeck will be your companion app for you to know your healthcare practition
   - You'll be able to add their card to your healthcare deck
   - Magic
 
-# Features
+### Features
   - Users will be able to edit their practitioner card lineup
   - A nifty carousel that shows all the cards you have scanned into your roster
 
-### Tech
+## Getting Started
 
-HealthDeck uses the following technologies and open source projects to work properly:
+These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
 
-* [Jest] and [Enzyme] - for testing 
-* [Firebase] - for database access
-* [React Native] - duh
-
-# Installation
-
-### Development environment prerequisites
+### Prerequisites
 HealthDeck requires these tools for development:
 
 - Node > 7 and npm (Recommended: Use [nvm](https://github.com/creationix/nvm))
@@ -70,9 +61,53 @@ HealthDeck requires these tools for development:
 - [JDK > 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 - [Android Studio and Android SDK](https://developer.android.com/studio/index.html)
 
-### Testing environment
-Running tests simply rquires you to type `yarn test` at the command line on the root directory. Simple! 
+### Installation
 
+- Clone the repo to a local directory:  
+`git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1.git healthdeck`
+- Go to your project's root folder and run `npm install`.
+- Create a `.env` file to store all your configuration constants. Remember to not commit this file, since it can store sensible information of your product.
+- Run `react-native run-ios` or `react-native run-android` to start the application!
+
+
+## Running the tests
+
+Running tests simply requires you to type `yarn test` at the command line on the root directory. Simple! 
+
+### Coverage Testing
+
+This space reserved for coverage testing procedures
+
+```
+Example test suite
+```
+
+### Coding style tests
+
+Explanation what these tests test and why
+
+```
+Give an example
+```
+### Smoke Testing
+
+Blurb about smoke tests here
+
+```
+More examples
+```
+
+
+
+## Built With
+HealthDeck uses the following technologies and open source projects to work properly:
+
+* [Jest] and [Enzyme] - for testing 
+* [Firebase] - for database access
+* [React Native] - duh
+
+## Versioning
+We use [SemVer](http://semver.org/) for versioning. Tags are in the process of being refactored, but in the meantime, to check the versions available, see the [tags on our repository](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/tags).
 
 ## Authors
 
