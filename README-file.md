@@ -1,6 +1,45 @@
-# HealthDeck
-[![Coverage Status](https://coveralls.io/repos/github/UniversityOfSaskatchewanCMPT371/term-project-team-1/badge.svg?branch=master)](https://coveralls.io/github/UniversityOfSaskatchewanCMPT371/term-project-team-1?branch=ID3Testing) [![Build Status](https://travis-ci.com/UniversityOfSaskatchewanCMPT371/term-project-team-1.svg?branch=ID3Testing)](https://travis-ci.com/UniversityOfSaskatchewanCMPT371/term-project-team-1) ![GitHub](https://img.shields.io/github/license/mashape/apistatus.svg)
+<h1 align="center">Healthdeck</h1>
 
+<div align="center">
+  <strong>Fun tidbits about your hospital staff</strong>
+</div>
+<div align="center">
+  A mobile app that introduces you to your health practitioners
+</div>
+
+<br />
+<div align="center">
+  <!-- Build Status -->
+  <a href="https://travis-ci.com/UniversityOfSaskatchewanCMPT371/term-project-team-1">
+    <img src="https://img.shields.io/travis/com/UniversityOfSaskatchewanCMPT371/term-project-team-1/ID3Testing.svg"
+      alt="Build Status" />
+  </a>
+  <!-- Test Coverage -->
+  <a href="https://coveralls.io/github/UniversityOfSaskatchewanCMPT371/term-project-team-1?branch=ID3Testing">
+    <img src="https://img.shields.io/coveralls/github/UniversityOfSaskatchewanCMPT371/term-project-team-1/ID3Testing.svg"
+      alt="Test Coverage" />
+  </a>
+  <!-- Stars -->
+  <a href="https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/stargazers">
+    <img src="https://img.shields.io/github/stars/UniversityOfSaskatchewanCMPT371/term-project-team-1.svg"
+      alt="Stars" />
+  </a>
+  <!-- Issues -->
+  <a href="https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/issues">
+    <img src="https://img.shields.io/github/issues/UniversityOfSaskatchewanCMPT371/term-project-team-1.svg"
+      alt="Issues" />
+  </a>
+  <!-- License -->
+  <a href="https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/blob/master/LICENSE">
+    <img src="https://img.shields.io/github/license/UniversityOfSaskatchewanCMPT371/term-project-team-1.svg"
+      alt="Stars" />
+  </a>
+
+
+
+</div>
+
+## Overview
 HealthDeck will be your companion app for you to know your healthcare practitioners better!
 
   - Just scan your practitioner's QR code from their ID
@@ -34,17 +73,21 @@ HealthDeck requires these tools for development:
 ### Testing environment
 Running tests simply rquires you to type `yarn test` at the command line on the root directory. Simple! 
 
-### The Dev Team
-You can contact any of us with questions you have about our project.  
+
+## Authors
+
+* **Molham Kaadan** - *Development Lead*
+* **Jesse Rathy** - *Testing Lead*
+* **Jay Pineda** - *Buildmaster*
+* **Austin Peters** - *Risk Manager*
+* **Ikram Salim** - *Project Manager*
+
+We can be contacted via email on the links below:
 [Kaadan] • [Peters] • [Pineda] • [Rathy] • [Salim]
 
+## License
 
-License
-----
-
-MIT
-
-**Free Software, Hell Yeah!**
+This project is licensed under the MIT License - see the [LICENSE.md](./LICENSE.md) file for details
 
 [//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
 
