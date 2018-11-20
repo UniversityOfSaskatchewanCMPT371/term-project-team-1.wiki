@@ -10,22 +10,7 @@ Currently, patients have to rely on themselves to keep track of whom they see. D
 - Run `react-native run-ios` or `react-native run-android` to start your application!
 
 ## Testing
-```
- type 
-
- yarn test after editing  
- "dependencies": {},
-
- "scripts": {
-
-   "test": "jest"
-
- } 
-
-this  my package.json from yarn
-The current tests in the system are more proof of concept jest tests then anything else
-after all they're written to test javascript and the code is currently in java so even if you wanted to run them it's not gonna do too much good
-```
+Testing is handled by Jest. Running the test suites simply require typing `yarn test` on the console at the root folder. 
 
 ## Prerequisites
 - Node > 7 and npm (Recommended: Use [nvm](https://github.com/creationix/nvm))
