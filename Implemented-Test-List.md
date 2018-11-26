@@ -10,8 +10,8 @@ File: Button.test.js
 * A snapshot test to see if a button renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
-### CardDetail - renders correctly
-File: CardDetail.test.js
+### ShowCard - renders correctly
+File: ShowCard.test.js
 * A snapshot test to see if an individual card renders as expected.
 * First it constructs a card with some specified details.
 * Then it attempts to render it.
@@ -22,9 +22,9 @@ File: CardSectionStyle.test.js
 * A snapshot test to see if a particular section of a card renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
-### CardsList - renders correctly
-File: CardsList.test.js
-* A snapshot test to see if a list of cards renders as expected.
+### ListItem - renders correctly
+File: ListItem.test.js
+* A snapshot test to see if an item in a list of cards renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
 ### CardStyle - renders correctly
@@ -37,6 +37,40 @@ File: Header.test.js
 * A snapshot test to see if the Header renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
+### Input - renders correctly with some random test input
+File: Input.test.js
+* A snapshot test to see if input renders the input value correctly given, in this case 'TestInput'
+* If what is renders is exactly what is specified by the value in the snapshot, this is successful.
+
+### Input - renders correctly with some Japanese character test input
+File: Input.test.js
+* A snapshot test to see if input renders the input value correctly given, in this case 'ドラゴンツリー'
+* If what is renders is exactly what is specified by the value in the snapshot, this is successful.
+
+### Input - renders correctly with some Arabic character test input
+File: Input.test.js
+* A snapshot test to see if input renders the input value correctly given, in this case 'البلوط العظيم'
+* If what is renders is exactly what is specified by the value in the snapshot, this is successful.
+
+### Input - renders correctly with some character input with spaces
+File: Input.test.js
+* A snapshot test to see if input renders the input value correctly given, in this case 
+'The Quick Brown Fox Jumped Over the Lazy Dog'
+* If what is renders is exactly what is specified by the value in the snapshot, this is successful.
+
+### Input - renders correctly with some hyphenated character input
+File: Input.test.js
+* A snapshot test to see if input renders the input value correctly given, in this case 
+'Anne-Marie'
+* If what is renders is exactly what is specified by the value in the snapshot, this is successful.
+
+### Input - renders correctly with some input with symbols
+File: Input.test.js
+* A snapshot test to see if input renders the input value correctly given, in this case 
+'$$@!&*(^)%%'
+* If what is renders is exactly what is specified by the value in the snapshot, this is successful.
+**Note: This might need to be checked and discussed more with Mo and Dr.Osgood -- Is it good to leave all symbols in? Are certain symbols potentially dangerous and unneeded, and maybe should NOT pass the input test? This is definitely a test worth revisiting, and looking into myself if I get time.**
+
 ## Functional Tests:
 
 ### Button - Button Press works
@@ -47,12 +81,22 @@ File: Button.test.js
 * Finally we directly call the onPress function in the prop and see if it's been called.
 * If it was called once it was a success.
 
-### CardDetail - it puts each item in the card properly
-File: CardDetail.test.js
+### ShowCard - it puts each item in the card properly
+File: ShowCard.test.js
 * A test that first creates a constant with some defined values for a card.
 * We then apply the values to a card and mount it.
 * We then get the props of whatever is mounted.
-* Then we make a constant of those props.
+* Then we make a constant of those props for each prop, and show the prop we're getting is what we expect.
+* Finally we check if the each of the props of our constant props is what we expected.
+* If everything matches to what we expected then it was a success.
+**Note: Currently this fails due to image being set to a static string due to it not working; this is a known issue and is an expected FAILURE. When the image is implemented and works, we can use this test to make sure the image testing works properly!**
+
+### ListItem- it puts each item in the card properly
+File: ListItem.test.js
+* A test that first creates a constant with some defined values for a list item (in this case, a card).
+* We then apply the values to a list item ( in this case, we apply the name, bio and profession) and mount it.
+* We then get the props of whatever is mounted (except bio, in this case, which is needed to mount but isn't used by ListItem explicitly).
+* Then we make a constant of those props for each prop, and show the prop we're getting is what we expect.
 * Finally we check if the each of the props of our constant props is what we expected.
 * If everything matches to what we expected then it was a success.
 
