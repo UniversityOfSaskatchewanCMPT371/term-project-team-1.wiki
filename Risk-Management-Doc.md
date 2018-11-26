@@ -6,6 +6,7 @@
 - Communication issues have been brought up to group
 - Main planning and communication has been moved to more active members
 - Build environment has been standardized across machines 
+- Documents have been reassigned to more active group members
     
 
 
