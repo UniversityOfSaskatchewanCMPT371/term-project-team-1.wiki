@@ -1,5 +1,5 @@
 ## Inspection 2
-### The write-ups for deliverable 4's inspection: 
+### The write-up for deliverable 5's inspection: 
 [Inspection 4](https://docs.google.com/document/d/1O0xi9anvPMgWQuHKFp_-S55BRat6IIYwm-J0kodIyRQ/edit?usp=sharing)
 
 ## Archive
