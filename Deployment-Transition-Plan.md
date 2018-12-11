@@ -4,11 +4,11 @@ Our team hopes to complete production on HealthDeck and then launch it on both t
 ### Early December : 
 Complete functioning app with subset of features for final class deliverable.
 ### December: 
-- Finalize plan to incorporate.
-- Work out ownership terms.
-- Work out business structure.
 - Work on implementing missing features.
 ### Early January:
+- Finalize plan to incorporate.
+  -  Work out ownership terms.
+  - Work out business structure.
 - Incorporate.
 - Finish implementation.
 - Create Apple developer account.
@@ -17,7 +17,7 @@ Complete functioning app with subset of features for final class deliverable.
 - Solidify business plan.
 - Get required participation of hospital wards/medi-clinics.
 - Approach co.labs. 
-- Submit app to Google/ Apple to be added to respective stores.
+- Submit app to Google/Apple to be added to respective stores.
 ## Notes
 One member of the team is considering proceeding on a separate fork.
 ## Formal Write-Up
