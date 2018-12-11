@@ -16,7 +16,6 @@
 [Implemented Test List](./Implemented-Test-List)  
 [Test Matrix](./Test-Matrix)  
 [Test Notes](./Test-Notes-for-IDs)
-
 [Estimated Defects](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-team-1/wiki/Calculation-of-Estimated-Defects)
 
 ## Documentation
