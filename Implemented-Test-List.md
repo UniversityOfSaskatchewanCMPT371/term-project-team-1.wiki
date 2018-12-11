@@ -100,6 +100,25 @@ File: ListItem.test.js
 * Finally we check if the each of the props of our constant props is what we expected.
 * If everything matches to what we expected then it was a success.
 
+### AuthReducer- it should have an initial state
+File: AuthReducer.test.js
+* A test that uses a created initial state, and then creates an undefined state to 'set' the initial state of the reducer
+*We then apply that initial state and check if it equals our created state
+
+### AuthReducer- it should not affect state
+File: AuthReducer.test.js
+* We make sure our fetch reducer is given a type that doesn't exist 
+*We then apply that initial state and check if it equals our created state, as the state that doesn't exist shouldn't change our state.
+
+### FetchReducer- it should have an initial state
+File: FetchReducer.test.js
+* A test that uses a created initial state, and then creates an undefined state to 'set' the initial state of the reducer
+*We then apply that initial state and check if it equals our created state
+
+### FetchReducer- it should affect state
+File: FetchReducer.test.js
+* We make sure our fetch reducer is given a type that doesn't exist 
+*We then apply that initial state and check if it equals our created state, as the state that doesn't exist shouldn't change our state.
 
 
 ## Manual Tests:
