@@ -3,7 +3,7 @@
 [Early Project Definition](./Early-Project-Definition)  
 [Development Workflow](./Development:-Workflow)  
 [Risk Analysis](./Risk-Management-Doc)  
-[Deployment/Transition Plan](./Deployment\/TransitionPlan)
+[Deployment/Transition Plan](./Deployment-Transition-Plan)
 
 ## Architecture
 [UML Diagram](./UML-Diagram)  
