@@ -5,66 +5,66 @@ Note: due to the merge of react-redux, none of the non-manual tests actually wor
 
 ## UI Tests:
 
-### Button - renders correctly
+### Button - renders correctly -- Matrix ID 120
 File: Button.test.js
 * A snapshot test to see if a button renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
-### ShowCard - renders correctly
+### ShowCard - renders correctly -- Matrix ID 140
 File: ShowCard.test.js
 * A snapshot test to see if an individual card renders as expected.
 * First it constructs a card with some specified details.
 * Then it attempts to render it.
 * If the card is defined and what is rendered is exactly what the snapshot specifies it was a success.
 
-### CardSectionStyle - renders correctly
+### CardSectionStyle - renders correctly -- Matrix ID 122
 File: CardSectionStyle.test.js
 * A snapshot test to see if a particular section of a card renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
-### ListItem - renders correctly
+### ListItem - renders correctly -- Matrix ID 141
 File: ListItem.test.js
 * A snapshot test to see if an item in a list of cards renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
-### CardStyle - renders correctly
+### CardStyle - renders correctly -- Matrix ID 119
 File: CardStyle.test.js
 * A snapshot test to see if the form a card takes renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
-### Header - renders correctly
+### Header - renders correctly -- Matrix ID 117
 File: Header.test.js
 * A snapshot test to see if the Header renders as expected.
 * If what is rendered is exactly what the snapshot specifies it was a success.
 
-### Input - renders correctly with some random test input
+### Input - renders correctly with some random test input -- Matrix ID 142
 File: Input.test.js
 * A snapshot test to see if input renders the input value correctly given, in this case 'TestInput'
 * If what is renders is exactly what is specified by the value in the snapshot, this is successful.
 
-### Input - renders correctly with some Japanese character test input
+### Input - renders correctly with some Japanese character test input  -- Matrix ID 143
 File: Input.test.js
 * A snapshot test to see if input renders the input value correctly given, in this case 'ドラゴンツリー'
 * If what is renders is exactly what is specified by the value in the snapshot, this is successful.
 
-### Input - renders correctly with some Arabic character test input
+### Input - renders correctly with some Arabic character test input  -- Matrix ID 144
 File: Input.test.js
 * A snapshot test to see if input renders the input value correctly given, in this case 'البلوط العظيم'
 * If what is renders is exactly what is specified by the value in the snapshot, this is successful.
 
-### Input - renders correctly with some character input with spaces
+### Input - renders correctly with some character input with spaces -- Matrix ID 145
 File: Input.test.js
 * A snapshot test to see if input renders the input value correctly given, in this case 
 'The Quick Brown Fox Jumped Over the Lazy Dog'
 * If what is renders is exactly what is specified by the value in the snapshot, this is successful.
 
-### Input - renders correctly with some hyphenated character input
+### Input - renders correctly with some hyphenated character input  -- Matrix ID 146
 File: Input.test.js
 * A snapshot test to see if input renders the input value correctly given, in this case 
 'Anne-Marie'
 * If what is renders is exactly what is specified by the value in the snapshot, this is successful.
 
-### Input - renders correctly with some input with symbols
+### Input - renders correctly with some input with symbols  -- Matrix ID 147
 File: Input.test.js
 * A snapshot test to see if input renders the input value correctly given, in this case 
 '$$@!&*(^)%%'
@@ -189,27 +189,7 @@ both of these are tests for the database to show they work
 
 **What Happened:**  The login fails, the user is told it was an invalid login and user is kept on the login screen.
 
-
-### Test 8: Adding a card with all correct information
-**Variables:** **name:** "Ruth", **bio:** "I have a wonderful husband, three lovely children and a super awesome dog", 
-**pro:** "Doctor"
-
-**What was done:** After the user logs in, they will be taken to a set of cards (if they have any cards added). In this area there is a button they can click to add professionals. In this, we fill in the fields, such as the profession, the bio of the person, and their name. We will add "Ruth" as the name, with the given bio inserted and the default profession chosen.
-
-**Expectation:** The card is added and shown in the mini-card list view, and when we click the card it has all the information.
-
-**What Happened:** Displays that card into the view
-
-### Test 9: Create a card with no info
-**Variables:** None
-
-**What was done:** After the user logs in, they will be taken to a set of cards (if they have any cards added). In this area there is a button they can click to add professionals. In this, we do not fill in any fields and simply push the 'add' button.
-
-**Expectation:** The card should not be made, and should state that there are missing fields, specifically the Name field.
-
-**What Happened:** The card is created and takes up space on the screen with nothing written in it; if we click it, it has no items in it (other then doctor) but fields still show up and take space. **Test failed**: This is worth automated testing in future milestones!
-
-### Test 10: Make sure Login button click works!
+### Test 8: Make sure Login button click works!
 **Variables:**None
 
 **What was done:** On the Login screen, there is a login button; To test we press the button on the login screen to make sure it does the right functionality 
@@ -218,25 +198,7 @@ both of these are tests for the database to show they work
 
 **What Happened:** All these expected functionalities are working as expected (illegal sign ins aren't allowed, legal ones are.)
 
-### Test 11: Add Button Works Expectedly
-**Variables:** None
-
-**What was done:** On the card-preview list screen after logging in, there is an add button; To test we press the button on the add screen to make sure it takes us to the page to actually add a new professional. 
-
-**Expectation:** On pressing the button, the user is moved to the form to fill out information of the professional.
-
-**What Happened:** Button is working as expected and the user is successfully taken to the form screen.
-
-### **Test: 12** Save Button Works Expectedly
-**Variables:** None
-
-**What was done:** When the user is in the form to add the card, they press the save button to save the professional being added.
-
-**Expectation:** If the user is legal, the card should be saved and added; if the card is missing required fields or one of the required fields is illegal in some way, the card should not be saved
-
-**What Happened:** The button works, but it's functionality isn't perfect: Currently, the button saves any card made, whether or not the fields are legal. **Test failed**: Many components of this button are looking perfect for automated tests in future!
-
-### Test 13: Enter Non-English Characters in email field
+### Test 9: Enter Non-English Characters in email field
 **Variables:**** email:** شجرة البلوط @test.com **password:**dragon 
 
 **What was done:** In the login scene, we click the login button with a name with Arabic email and a standard English password inputted.
@@ -245,7 +207,7 @@ both of these are tests for the database to show they work
 
 **What Happened:** The Arabic text cannot even be inputted into the login field for the screen in the emulator **Test failed** This would be good to add automated tests both UI and functionally to see if it's a functional problem or a problem with the UI.
 
-### Test 14: Drop down for doctors or other professions
+### Test 10: Drop down for doctors or other professions
 **Variables:** None
 
 **What was done:** In the form to add a professional, Press the drop down menu for professions to check to make sure the drop down has all the values and that they can be changed.
@@ -254,7 +216,7 @@ both of these are tests for the database to show they work
 
 **What Happened:** Does actually display all options when clicked, and when clicked on a specific profession again, does select the right profession.
 
-### Test 15: Create a card with 'Other' Profession
+### Test 11: Create a card with 'Other' Profession
 **Variables:** **name:** "Jeff", **bio:** "I love to play the guitar and sit with my 3 cats", **pro:** "Other"
 
 **What was done:** After the user logs in, they will be taken to a set of cards (if they have any cards added). In this area there is a button they can click to add professionals. In this, we fill in the fields, such as the profession, the bio of the person, and their name. We will add "Jeff" as the name, with the given bio inserted and instead of using the default "Doctor" Profession, we use the "Other" profession.
