@@ -39,4 +39,4 @@ For coding styling we decided to go with ESLint and [Airbnb's styleguide](https:
 ## Useful resources & Further reading
 This are some posts/guides that explain some things that we use inside the project:
 
-- [React-Native-Navigation and Redux](https://medium.com/react-native-training/explanation-of-react-native-navigation-wix-with-redux-deabcee8edfc).
+- [React-Native-Navigation and Redux](https://medium.com/differential/react-native-basics-using-react-native-router-flux-f11e5128aff9).
