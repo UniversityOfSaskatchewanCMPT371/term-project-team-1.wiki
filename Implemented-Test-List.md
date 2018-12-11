@@ -1,7 +1,7 @@
 # Currently Implemented Tests (ID3)
 Note: due to the merge of react-redux, none of the non-manual tests actually work despite being implemented properly/mostly properly (CardDetail needs to be changed to ShowCard, for example, and probably needs slight changes to work, but the idea is still the same)
 
-** tests are found in either <rootfolder>/src/components/__tests__  or <rootfolder>/src/reducers/__tests__  where <rootfolder> is whatever folder the git pulls the entire project to.**
+** tests are found in either <rootfolder>/src/components/__tests__  or <rootfolder>/src/reducers/__tests__  where <rootfolder> is whatever folder the git pulls the entire project to. **
 
 ## UI Tests:
 
